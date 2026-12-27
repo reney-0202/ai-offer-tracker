@@ -1,0 +1,842 @@
+window.REVIEW_LOG=[
+  {
+    "date": "2026-12-27",
+    "area": "独立迁移后首次全站复核与数据更新",
+    "summary": "原 ChatGPT 工作区站点自 2026-12-19 后未再更新；本次迁出到独立静态站（保留全部原有优惠 ID 与浏览器标记兼容）。本轮 77 条记录经 2026-12-27 官方页/官方文档核验刷新日期（含新增官方活动），合并后库内共 134 条（当前/待确认/未开始 82 条，历史已结束 52 条）。主要变更：确认结束并归档 Manus 黑五及定向、Google 黑五非订阅档、OpenDesign 黑五、Luxor $250（官方标 ended）、DreamTo Nano Banana 免费（官方 FAQ 称不免费）、Burn The Chat 赞助申领、SubQ 旧限免（改 5 折）、Workspace 旧五折、OpenKodo 旧 $99 Max 八折（原页 404 且套餐改版）。修正规则/价格：Movistar 改前 6 个月 €16.80、OpenRouter Mistral 5 Nano 标准线五折价变为 $0.05775/$0.165、River 免费扩为分享 traces 用 Kimi 3.1 Pro 与 DeepSeek V4.1 Flash、腾讯 TokenHub 按 12-24 文档补全、OpenKodo 年末倒计时说明、xAI 推荐补美国地区限制。新增官方核验活动：Claude 年末 2 倍用量（至 2027-01-03 16:00 PT；一次性重置已于 12-24 过期）与免费贴纸包、Kiro 赠 10,000 积分（至 12-31 23:59 UTC）、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与每日开门折扣、Vercel $10 Holiday Bundle、OpenAI Codex for Open Source、Upstage Solar Mini 4.5 API 七折、OpenKodo 圣诞年付与充赠、Slapjam FinalForge 赠额、Command Code 模型 Deals、Qoder 六条现行官方活动。对官网返回 403/SPA 空壳或仅有第三方汇总的少数条目保留原核验日或明确标「待核实」，未伪造核验时间。套餐总表 catalog 未做全量重核，顶部套餐核验日保留原值。",
+    "links": [
+      [
+        "Claude 年末活动官方条款",
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ],
+      [
+        "Kiro 年末条款",
+        "https://kiro.dev/2026/holiday-terms/"
+      ],
+      [
+        "Sybil 官方定价",
+        "https://sybil.com/pricing"
+      ],
+      [
+        "Vercel Holiday Bundle",
+        "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+      ],
+      [
+        "Qoder 官方活动文档",
+        "https://docs.qoder.com/events/december-first-purchase"
+      ],
+      [
+        "模真真公开数据仓（部分线索来源）",
+        "https://github.com/mozhenzhen/ai-pricing-and-free-quota"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "area": "Gemini Helium 上线、桌面限免和 API 优惠",
+    "summary": "Google AI Plus 标示 Helium；免费 Gemini App 由系统择机使用，Search AI Mode 非免费用户通用权益。补 River 数据共享限免、Arena 网页直选与独立 API 充值优惠、Skydive 节日独立分钟池、ZCode 第二批、OpenRouter 与其他原厂福利。未用优惠折算订阅额度；ModelDial 的 12 月 18 日 Astra 快照及 Business Pro Chat 不改。",
+    "links": [
+      [
+        "Google Helium",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      [
+        "River",
+        "https://river.ai/pilot"
+      ],
+      [
+        "Arena API",
+        "https://arena.ai/product/api"
+      ],
+      [
+        "Skydive",
+        "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+      ],
+      [
+        "ZCode",
+        "https://x.com/zcode_ai/status/2133870101468258418"
+      ],
+      [
+        "OpenRouter",
+        "https://openrouter.ai/collections/discounted-models/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "area": "Codex Astra 实测校准、学生赞助与限时用量",
+    "summary": "ModelDial 按 12 月 18 日 Pro 200 和 Pro 500 样本校准 GPT-6.3 Astra；Pro 100 是半额换算，Plus 未变，12 月 12 日 Pro 外推留作历史。新增 ForgeHacks、Google Vids、Qoder Ultimate、Copilot 自动审查与其他已核福利。没有改 Business Pro Chat。",
+    "links": [
+      [
+        "ModelDial",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ],
+      [
+        "ForgeHacks",
+        "https://forgehacks-december-2026.devpost.com/"
+      ],
+      [
+        "Google Vids",
+        "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+      ],
+      [
+        "Qoder",
+        "https://docs.qoder.com/events/ultimatefreedec"
+      ],
+      [
+        "GitHub",
+        "https://docs.github.com/en/site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "area": "Nexus 截止变更、搜索与语音福利、共享额度",
+    "summary": "Fireworks 提前交件，另列当晚截止的开发反馈重置。新增 Epochal 教育搜索等 API 额度和 Vercel Fish Audio 限免。Kiro 部分模型转为正式支持，不改变倍率或企业资格；按 OpenAI 最新帮助补共享窗口，不改旧 Business Pro Chat 记录。ModelDial 数据仍是 12 月 12 日。",
+    "links": [
+      [
+        "Fireworks",
+        "https://ultra-fast-buildathon.fireworks.ai/"
+      ],
+      [
+        "Epochal",
+        "https://epochal.com/education"
+      ],
+      [
+        "Vercel",
+        "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+      ],
+      [
+        "Kiro 变更",
+        "https://kiro.dev/changelog/models/fable-5-2-grok-4-7-gpt-6-active/"
+      ],
+      [
+        "OpenAI 共享用量",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "area": "客户端免用量、学生档与活动赞助",
+    "summary": "补 OpenCode 1214 免费版及独立付费折扣、WorkBuddy 国际签到、Burn The Chat 投稿与赞助额度、Manus 活动库存待确认和 Mistral 学生档。Dark Factory 已收录，不另建。OpenDesign 两个公开页面的谷价口径不一致，暂不替换原额度；ModelDial 仍显示 12 月 12 日数据截点。",
+    "links": [
+      [
+        "OpenCode 官方模型",
+        "https://opencode.ai/docs/console/models"
+      ],
+      [
+        "WorkBuddy 官方签到",
+        "https://www.workbuddy.ai/docs/zh/workbuddy/check-in-credits"
+      ],
+      [
+        "Burn The Chat",
+        "https://www.burnthechat.com/"
+      ],
+      [
+        "Manus",
+        "https://manus.im/events/building-a-cult-brand"
+      ],
+      [
+        "Mistral 定价",
+        "https://mistral.ai/pricing/"
+      ],
+      [
+        "OpenDesign 定价",
+        "https://open-design.ai/zh/pricing/"
+      ],
+      [
+        "OpenDesign Go",
+        "https://go.open-design.ai/zh/"
+      ],
+      [
+        "ModelDial",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "area": "模型限免延长、OpenDesign 年末权益和线上活动",
+    "summary": "收录 PiRouter 共享免费池、WorkBuddy 国际客户端限免、Fireworks Nexus 福利、MongoDB Build Lab，以及 OpenDesign 高阶档活动；订阅额度与限时权益分开。更新 SubQ Savant 公开限免；不改 Business Pro Chat 或未能验证的新上游样本。",
+    "links": [
+      [
+        "PiRouter",
+        "https://pirouter.ai/events/astra"
+      ],
+      [
+        "WorkBuddy",
+        "https://x.com/WorkBuddy_AI/status/2132550219271479469"
+      ],
+      [
+        "Fireworks",
+        "https://ultra-fast-buildathon.fireworks.ai/"
+      ],
+      [
+        "MongoDB",
+        "https://www.mongodb-build-lab.com/rules"
+      ],
+      [
+        "OpenDesign Go",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "SubQ",
+        "https://subq.ai/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "area": "Astra 额度样本、API 与第三方活动",
+    "summary": "增加 ModelDial 12/12 GPT-6.3 Astra 单账号实测及按比例推算的 Pro 数据；不是官方配额。补 Solar Mini 4.5 两条独立路径、freecode 限免、Meshy 首年折扣和 Qoder Step 5 费率；更正 Grok Build 使用资格，并区分 Archil 投稿和领取时间。保留已有标记和历史。",
+    "links": [
+      [
+        "ModelDial 实测",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ],
+      [
+        "Grok Build 模型和计费",
+        "https://docs.grok.com/build/agents-window/models-and-pricing"
+      ],
+      [
+        "Upstage 公告",
+        "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+      ],
+      [
+        "freecode 公告",
+        "https://freecode.sh/blog/muse-ember-1-1"
+      ],
+      [
+        "Meshy 官方优惠",
+        "https://www.meshy.ai/promo-code"
+      ],
+      [
+        "Qoder 官方费率",
+        "https://docs.qoder.com/events/step-5-discount"
+      ],
+      [
+        "Archil 规则",
+        "https://archil.com/holiday-hackathon"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "area": "OpenKodo Ultra、媒体限免与活动资格更正",
+    "summary": "补 Ultra 月价、共享窗口及逐模型上限，并单列新旗舰限时半价；补 Cursor Muse Ember 1.1 限免、DreamTo 新客生图和 Business 广告赠额。Merry Shipmas OpenAI API $100 仅旧金山实际签到，另列 Luxor $250 云平台额度。没有用 ModelDial 访问日期覆盖旧实测。",
+    "links": [
+      [
+        "OpenKodo 公开定价",
+        "https://openkodo.ai/pricing"
+      ],
+      [
+        "Grok Build 模型表",
+        "https://docs.grok.com/build/agents-window/models-and-pricing"
+      ],
+      [
+        "Merry Shipmas 规则",
+        "https://www.merryshipmas.com/rules#claiming-a-prize"
+      ],
+      [
+        "Luxor 赞助页",
+        "https://luxor.ai/events/merry-shipmas"
+      ],
+      [
+        "DreamTo 官方",
+        "https://www.dreamto.ai/"
+      ],
+      [
+        "OpenAI 广告赠额",
+        "https://help.openai.com/en/articles/20001633-claiming-ad-credits-for-your-chatgpt-business-workspace"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "area": "GPT-6.3 Astra、Devin SWE 与新活动",
+    "summary": "补 Factory 完整倍率和 Copilot 长上下文费率；Devin 自助付费 Pro／Max／Teams 桌面与 CLI 的 SWE-2、SWE-2 Flash 当前免费，Free／试用另计，不换算成无限额度。补 ZCode 周末赠额、SubQ 限免与比赛、Manus Webathon。ModelDial 仍显示 12 月 8 日快照，Business Pro Chat 次数未改。",
+    "links": [
+      [
+        "Factory 官方模型",
+        "https://docs.factory.com/models"
+      ],
+      [
+        "Copilot 官方费率",
+        "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      ],
+      [
+        "Devin 模型条款",
+        "https://docs.devin.ai/desktop/models"
+      ],
+      [
+        "SubQ 模型费率",
+        "https://docs.subq.ai/using-the-api/release-notes/"
+      ],
+      [
+        "Manus 活动",
+        "https://luma.com/manus-aizm"
+      ],
+      [
+        "ModelDial 样本",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "area": "Business 插件赠额与限时 API",
+    "summary": "新增 Business 12 月四项及独立 Oracle／PayPal 工作区赠额、个人 Adobe 积分；横幅、资格及库存分开。核实 Asari 现为 $20，新增 packet.ai 限免、腾讯云 3D 体验包、Gemini Team Standard 试用和 Slapjam。补 Merry Shipmas 挑战开放美东时间。未从榜单样本外推官方额度。",
+    "links": [
+      [
+        "OpenAI 插件条款",
+        "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions"
+      ],
+      [
+        "Asari 定价",
+        "https://asari.ai/pricing"
+      ],
+      [
+        "packet.ai 限免",
+        "https://packet.ai/token-factory-free"
+      ],
+      [
+        "腾讯云体验包",
+        "https://cloud.tencent.com/document/product/1823/130053"
+      ],
+      [
+        "Gemini Team Standard",
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent?hl=en"
+      ],
+      [
+        "Slapjam #4",
+        "https://itch.io/jam/slapjam-ai-4"
+      ],
+      [
+        "Shipmas FAQ",
+        "https://merryshipmas.com/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "area": "OpenKodo 12 月计费与新活动",
+    "summary": "补 OpenKodo 年付、共享窗口、视频钱包计费，以及生图和部分模型在续费时切换的规则。更新 Devin 联用 ChatGPT 超限规则。新增 Shipmas 限量 API、Archil 基础设施、Dark Factory、Manus Slides 与 Muse Ember 限免。",
+    "links": [
+      [
+        "OpenKodo 官方计费",
+        "https://openkodo.ai/docs/billing"
+      ],
+      [
+        "Devin 计费",
+        "https://docs.devin.ai/admin/billing/chatgpt"
+      ],
+      [
+        "Shipmas 报名",
+        "https://luma.com/26pn0mh3"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "area": "人民币参考汇率",
+    "summary": "按中国外汇交易中心当日 09:15（北京时间）中间价将美元折算更新为 1 美元兑 6.7053 元。原币标价与非美元报价不变。",
+    "links": [
+      [
+        "中国外汇交易中心",
+        "https://www.chinamoney.com.cn/chinese/bkccpr/index.html"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "area": "OpenKodo / OpenDesign 套餐详情",
+    "summary": "首页新增两个独立入口。OpenKodo 按套餐列可用模型和官方单模型上限；OpenDesign 独立展示 Coding 和高级模型／媒体扣减规则。",
+    "links": [
+      [
+        "OpenKodo 官方定价",
+        "https://openkodo.ai/pricing"
+      ],
+      [
+        "OpenDesign 官方额度",
+        "https://open-design.ai/zh/model-credits/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "area": "OpenDesign 与 OpenKodo",
+    "summary": "细分 OpenDesign Go／Plus 的 Coding 窗口、旗舰与媒体共用的 $20 池及年付限时权益。独立收录 OpenKodo 四档、共享上限和 Max 首期折扣，不与 OpenCode Go 合并。访客各自的标记仅留当前浏览器。",
+    "links": [
+      [
+        "OpenDesign 官方价格",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenKodo 官方价格",
+        "https://openkodo.ai/pricing"
+      ],
+      [
+        "OpenKodo 套餐与接入",
+        "https://openkodo.ai/docs/faq"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "area": "Devin SWE-2.1、Gemini 原生费率与免费推理",
+    "summary": "修正 Devin 自助付费 Desktop／CLI 的 SWE-2.1：当前官方免费无公布结束日，仅试用档进入 12 月折扣，不含 Cloud／Ultrafast。新增 Gemini 3.6／3.8 Flash 原生 Standard 阶段价、AMD Token Factory 免费开发限额和 SubQ 原生限时免费提示。补 MiniMax 国际 Code 夜间套内 0.5×，不改 ModelDial 历史估算或 Business Pro Chat 次数。",
+    "links": [
+      [
+        "Devin 模型费率",
+        "https://docs.devin.ai/desktop/models"
+      ],
+      [
+        "Gemini API",
+        "https://aistudio.google.com/docs/pricing"
+      ],
+      [
+        "AMD 限流",
+        "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/rate-limits/"
+      ],
+      [
+        "SubQ 官方",
+        "https://subq.ai/"
+      ],
+      [
+        "MiniMax 国际活动",
+        "https://platform.minimax.io/docs/m-plan/off-peak-offer"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "area": "Codex／Antigravity 第三方用量与 Qoder 国际版活动",
+    "summary": "12/08 ModelDial 更新 GPT-6.2 Sol/Astra、Antigravity Neon/Carbon/Hydrogen 月均估算，旧快照保留，官方可用性和计划承诺分开。新增 Qoder 国际版 M4 限时每日免费，核对 Step 5 临时月等值、Hy4 flash 付费计量；Manus 官网域名与自定义域名续订规则分开。Droid Neon 现行为 1.2×，未改 Business Pro Chat 次数。",
+    "links": [
+      [
+        "ModelDial 快照",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ],
+      [
+        "OpenAI 共池",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      ],
+      [
+        "Antigravity 模型表",
+        "https://antigravity.google/docs/models/"
+      ],
+      [
+        "Qoder 国际版 M4",
+        "https://docs.qoder.com/events/minimax-m4-discount"
+      ],
+      [
+        "OpenCode 模型表",
+        "https://opencode.ai/console/go"
+      ],
+      [
+        "Manus WebDev",
+        "https://help.manus.im/en/articles/13885710-how-does-webdev-billing-work"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "area": "OpenCode M4、Google Cloud 赠额和火山方舟",
+    "summary": "补 OpenCode Go／Go Plus 的 MiniMax M4 共享短窗、周和月额度；Google 主订阅人的 Cloud 赠额及 Gemini API 抵扣条件；火山方舟 Agent Plan 两月限量价、续费与模型系数，另列 Coding Plan Lite 单账号拟合。原标记和历史样本不改。",
+    "links": [
+      [
+        "OpenCode 模型与用量",
+        "https://opencode.ai/console/go"
+      ],
+      [
+        "Google AI Studio 领取说明",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/"
+      ],
+      [
+        "方舟 Agent Plan 优惠",
+        "https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-universal-promotion"
+      ],
+      [
+        "方舟 Agent Plan 系数",
+        "https://console.volcengine.com/ark/region:cn-beijing/docs/agent-plan-personal-afp-credits-billing-rules"
+      ],
+      [
+        "方舟 Lite 独立测试",
+        "https://codingplan.fyi/articles/quota_tests/bytedance-ark/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "area": "MiniMax M4、Manus 地区活动与 Devin 费率",
+    "summary": "新增中国大陆 M Plan 的 M4 周池规则和 12 月 3 日 ModelDial 单账号跨档推算，国际区不补猜，旧快照不改日期。补 Manus 墨西哥活动的 UTC 截止与加购到期规则，不把活动公告当作个人可领取额度。Devin SWE-2 Flash 已结束免费，费率切换原数值无变。Business Standard Pro Chat 原额度不改。",
+    "links": [
+      [
+        "MiniMax M Plan 官方规则",
+        "https://platform.minimax.cn/docs/m-plan/intro"
+      ],
+      [
+        "MiniMax 用量窗口",
+        "https://platform.minimax.cn/docs/m-plan/usage-rules"
+      ],
+      [
+        "ModelDial 对照",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ],
+      [
+        "Manus 墨西哥活动",
+        "https://manus.im/events/mexico-app-of-the-day-202612"
+      ],
+      [
+        "Manus 积分规则",
+        "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
+      ],
+      [
+        "Devin 自助费率",
+        "https://docs.devin.ai/desktop/models"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "area": "Muse Code 第三方用量与独立评测",
+    "summary": "补 Everyday、High 与 Power 的五个用量／操作样本和一组独立基准。区分原生 CLI、非官方客户端、Contributor、缓存比重、五小时／周计量与 API 等值。未找到 Maximum 可核对实测，官方报价与个人 Muse 用量保持原样。",
+    "links": [
+      [
+        "Everyday 周样本",
+        "https://bhashika.org.in/logs/2026/the-5-musecode-everyday-plan"
+      ],
+      [
+        "High 同任务对照",
+        "https://www.reddit.com/r/ChatGPTCoding/comments/1xmvj0e/muse_wonder_10_metas_muse_code_vs_deepseek_v41/"
+      ],
+      [
+        "Windows Power",
+        "https://www.reddit.com/r/ChatGPTCoding/comments/1xugdkv/i_tested_codex_google_antigravity_and_meta_muse/"
+      ],
+      [
+        "Artificial Analysis",
+        "https://artificialanalysis.ai/agents/coding-agents/muse-code"
+      ],
+      [
+        "Meta 官方套餐",
+        "https://dev.meta.ai/help/subscriptions/what-is-a-muse-code-subscription"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "area": "Google 学生档与 OpenDesign 本地计费",
+    "summary": "加拿大官方页列 AI Plus 学生免费一年、续费 CAD 6.99／月；补美国 Pro 试用与付费 Pro 的 Antigravity 差异及现有订阅切换规则。OpenDesign 分开本地 CLI、BYOK 与 Go 托管。另：硅基流动中国站 Xing4.1-Preview 免费至 12 月 15 日，16–20 日 2 折，可作 OpenCode 与 DeepSeek Harness 同模型直连的待测候选，不是 OpenCode 订阅额度。未实测，不确认账户限额及截止时刻。ModelDial 仍为 11 月 25 日快照。",
+    "links": [
+      [
+        "加拿大学生优惠",
+        "https://gemini.google/ca/students/?hl=en-CA"
+      ],
+      [
+        "学生方案切换",
+        "https://support.google.com/googleone/answer/17422238?hl=en"
+      ],
+      [
+        "Antigravity 计量与模型",
+        "https://antigravity.google/docs/plans/?hl=en"
+      ],
+      [
+        "OpenDesign 本地 CLI",
+        "https://open-design.ai/help/local-agents/"
+      ],
+      [
+        "硅基流动活动",
+        "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "area": "OpenDesign 年付、Claude 加购、Grok Build 与模型变动",
+    "summary": "OpenDesign 官方页明确各档首年与年续报价，Go 的 $220 为 Flash Eco 模型等值，不是余额；补 5 小时与周限制。Claude 购入用量积分补到期规则及地区例外。Cursor 新名与订阅迁移分开。补 Kiro Amazon Ergo 限量预览、Copilot 12 月 14 日下架提醒与 Muse 巴西上线。Devin Flash 切换及 ModelDial 11 月 25 日快照核对后保留。",
+    "links": [
+      [
+        "OpenDesign 账单",
+        "https://open-design.ai/zh/help/billing/"
+      ],
+      [
+        "OpenDesign Go 报价",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "Claude 消费端积分条款",
+        "https://www.anthropic.com/legal/consumer-credit-terms"
+      ],
+      [
+        "Grok Build 改名",
+        "https://grok.com/news/cursor-is-now-grok-build"
+      ],
+      [
+        "Amazon Ergo 预览",
+        "https://kiro.dev/blog/ergo/"
+      ],
+      [
+        "Copilot 下架公告",
+        "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/"
+      ],
+      [
+        "Meta 巴西公告",
+        "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "area": "Droid Neon 促销与 Gemini API 迁移",
+    "summary": "Droid 的 Gemini 4 Neon 至 12 月 7 日（含）按 0.84×，之后恢复 1.2×；官方未给切换时刻。同预算可用 token 粗算回到促销期的 70%。Google 12 月 15 日移除 AI Studio 的 Argon 选择项，原生 API 自行转到 Carbon 并按其费率计费；不外推到其他平台。Devin 与 OpenAI 均确认 Devin 不支持 Business 额度共享，补入套餐解读。保留原 ModelDial 样本与领取标记。",
+    "links": [
+      [
+        "Factory 模型官方费率",
+        "https://docs.factory.com/models"
+      ],
+      [
+        "Google AI Studio 弃用公告",
+        "https://aistudio.google.com/docs/deprecations#gemini-4-models"
+      ],
+      [
+        "Devin 额度共享",
+        "https://docs.devin.ai/admin/billing/chatgpt"
+      ],
+      [
+        "OpenAI 支持清单",
+        "https://learn.chatgpt.com/docs/sign-in-with-chatgpt#partners"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "area": "Business 新建截止、Notebook 用量、Console 费率与 X 迁移",
+    "summary": "新 Business 工作区双倍周用量截止从 11 月 30 日延至 12 月 7 日（含），权益至 12 月 31 日，原工作区不适用。补 Gemini Notebook 的独立用量口径、OpenCode Console 的两款按量折扣及免费模型外接限制；明确 X 合并自愿、不可撤销，入口会影响 Cursor。ModelDial 仍为 11 月 25 日快照，未把未核实社区贴或活动线索当新费率。",
+    "links": [
+      [
+        "Business 新建工作区条款",
+        "https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business"
+      ],
+      [
+        "Gemini Notebook 用量",
+        "https://support.google.com/gemininotebook/answer/17670842?hl=en"
+      ],
+      [
+        "OpenCode Console 费率",
+        "https://opencode.ai/docs/console/models/"
+      ],
+      [
+        "OpenCode 外接 Harness",
+        "https://opencode.ai/docs/console/harnesses/"
+      ],
+      [
+        "X 迁移与 Cursor",
+        "https://docs.grok.com/x-subscription/x-premium"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "area": "Gemini API、OpenCode Go 与 Kiro 共享许可",
+    "summary": "Gemini 4 Carbon／Argon 原生标准 API 首发价结束，改按每百万输入 $4／缓存读 $0.20／输出 $20；会员额度不变更。补上 OpenCode Go 的官方用量读取方式及已验证客户端。新增 AWS Quick × Kiro 管理员申请预览，区分普通 Kiro 池与个人套餐。Business 专门文档仍列 Standard 15 条 Pro Chat/月与 Premium 50 条/周；12 月开始分批合并的通用说明未公布此额度的改动，不改原记录。",
+    "links": [
+      [
+        "Google API 标准费率",
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      [
+        "OpenCode Go 用量",
+        "https://opencode.ai/docs/console/go/#usage"
+      ],
+      [
+        "AWS Quick 与 Kiro 预览",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+      ],
+      [
+        "Business Pro Chat",
+        "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "area": "Business Fast 与 Copilot Fusion",
+    "summary": "新增 Business Standard／Premium Fast 按标准速度费率扣减的限时优惠；GitHub 官方明确付费档 Fusion 模型费用七折持续至 12 月 31 日。两项均不是订阅费折扣。复核 12 月合并及原 Business Pro Chat 次数，未发现新的公布次数。模型倍率保留各平台原截止口径，ModelDial 仍为 11 月 25 日快照。",
+    "links": [
+      [
+        "Business Fast 官方说明",
+        "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits"
+      ],
+      [
+        "Copilot Fusion 官方说明",
+        "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
+      ],
+      [
+        "ChatGPT 合并说明",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      ],
+      [
+        "ModelDial 样本",
+        "https://modeldial.com/subscriptions?currency=USD&period=month&view=insights"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "area": "OpenDesign 黑五",
+    "summary": "新增官方公布的 OpenDesign Go 黑五模型权益。普通年付报价与活动分别展示；不推定当前结账资格、首期成交价或领取截止。Manus 明确截止维持原条目，Google 新客仍待核。",
+    "links": [
+      [
+        "OpenDesign Go 官方活动与模型权益",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenDesign Go 当前官方报价",
+        "https://open-design.ai/pricing/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "area": "模型可用性与计费",
+    "summary": "记录 Antigravity 11 月 30 日下架范围，保留 Argon 实测历史；补齐 Kiro 企业 GPT-6 Luna 和 Sonnet 4.0、Copilot 的部分 Claude 费率。12 月 ChatGPT 合并无已核实的 Business Pro Chat 新次数；Google 黑五新客专属价仍待核。",
+    "links": [
+      [
+        "Antigravity 模型表",
+        "https://antigravity.google/docs/models?app=antigravity"
+      ],
+      [
+        "Kiro 费率",
+        "https://kiro.dev/docs/models/"
+      ],
+      [
+        "Copilot 费率",
+        "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      ],
+      [
+        "ChatGPT 合并说明",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      ],
+      [
+        "Google One 新客通用条款",
+        "https://one.google.com/offer/specialoffer"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "area": "黑五与历史优惠",
+    "summary": "Google 老用户提前档归历史；非订阅用户档单列，金额、地区和截止待核。补核 Cursor 旧学生年及旧邀请码截止；不混同 X 推荐。",
+    "links": [
+      [
+        "Google 产品负责人公告",
+        "https://x.com/vikaskansalHQ/status/2123833450297995624"
+      ],
+      [
+        "Cursor 学生规则",
+        "https://cursor.com/help/account-and-billing/student-discount"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "area": "学生及合作福利",
+    "summary": "核实 Kiro、Codex 学生规则、Copilot Student 档及 Google 资格；新增 Manus SkillsFuture 和 Meshy 合作线索，后者不把比赛截止当领取截止。",
+    "links": [
+      [
+        "Kiro 学生条款",
+        "https://kiro.dev/students/terms/"
+      ],
+      [
+        "Codex 学生条款",
+        "https://developers.openai.com/community/students"
+      ],
+      [
+        "Copilot 档位",
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ],
+      [
+        "Meshy 合作页",
+        "https://www.meshy.ai/z-axis-awards"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "area": "独立计费与共享",
+    "summary": "区分 Claude API 赠额与购买的 Usage Credits；补 Manus Flex、Cursor BYOK 及 Devin 链接个人 ChatGPT 的实际扣费范围。OpenAI 现已写 12 月开始合并，未公布各 Business 档 Pro Chat 具体新次数，不改旧额度。",
+    "links": [
+      [
+        "Claude API 赠额",
+        "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
+      ],
+      [
+        "Devin 联动",
+        "https://docs.devin.ai/admin/billing/chatgpt"
+      ],
+      [
+        "ChatGPT 合并说明",
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "area": "模型费率抽查",
+    "summary": "复核 Droid、Kiro、Copilot 费率页和 Devin 自助 SWE 的促销期。保留 ModelDial 样本的原日期，未以本次浏览日期代替样本日。",
+    "links": [
+      [
+        "Droid",
+        "https://docs.factory.com/models"
+      ],
+      [
+        "Kiro",
+        "https://kiro.dev/docs/models/"
+      ],
+      [
+        "Copilot",
+        "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      ],
+      [
+        "Devin",
+        "https://docs.devin.ai/desktop/models"
+      ]
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "area": "Devin 模拟用量",
+    "summary": "按读缓存 95%、新输入 4%、输出 1% 的混合价对照 Opus 5.5，展示同预算 token 估算；官方扣法未知，缺价与零价单独处理。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "模型倍率换算",
+    "summary": "核对 Copilot、Droid、Kiro、Devin；按下拉选择和 ModelDial 样本换算，独立处理长上下文、促销和不可类推的额度。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "扩展 ModelDial 目录",
+    "summary": "加入国内外独立档、更多 Codex／Claude／Antigravity 模型以及历史 SuperGrok。地区和第三方快照价单列，已对照的官方月价不与估算混用。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "福利核验",
+    "summary": "补查 Google 硬件合作；Jio 新领结束。Google AI 续费半价保留为有报道但未核到账号结账的线索。用 OpenCode 官方更新日志识别历史 $5 首月。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "用量研究",
+    "summary": "核对 ModelDial 11 月 25 日快照与多处原帖，按套餐、模型、窗口、证据来源拆分；社区测得与根据表计推算不混列。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "板块区分",
+    "summary": "官方订阅保留常规价、年付、工具权益和 API 关系；福利羊毛独立追踪价格、资格、截止日和原标记。"
+  },
+  {
+    "date": "2026-11-26",
+    "area": "地区与渠道",
+    "summary": "官网美国标价、其他地区原币与人民币参考换算分开；定位不证明有资格，定向结账仍须自行确认。"
+  }
+];

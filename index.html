@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="中文 AI 订阅价格、额度与优惠追踪站"><title>AI 订阅追踪</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="providers.css"><script defer src="offers.js"></script><script defer src="catalog.js"></script><script defer src="research.js"></script><script defer src="modeldial-more.js"></script><script defer src="review-log.js"></script><script defer src="promotions.js"></script><script defer src="tracker-core.js"></script><script defer src="published-offers.js"></script><script defer src="model-rates.js"></script><script defer src="model-calc.js"></script><script defer src="channel-audit-data.js"></script><script defer src="shop-directory.js"></script><script defer src="channel-register.js"></script><script defer src="plan-review.js"></script><script defer src="app.js"></script></head>
+<body><main>
+<header><div class="eyebrow">AI SUBSCRIPTION TRACKER</div><h1>AI 订阅追踪</h1><p>比价格、看额度，再决定值不值得领。</p><div class="hero-meta"><span id="verified"></span><span>网页报价 · 以实际结账为准</span></div></header>
+<nav class="provider-index" aria-label="专题：模型与额度">
+<a href="./openkodo.html"><strong>OpenKodo 套餐详情</strong><span>四档价格、可用模型、逐模型与短窗口额度</span></a>
+<a href="./opendesign.html"><strong>OpenDesign 套餐详情</strong><span>Go Plus：Coding 最高 $290 + 高级模型 / 媒体 $20</span></a>
+</nav>
+<nav aria-label="视图" id="nav"><button id="show-plans" aria-controls="plans-view" aria-pressed="true">官方订阅</button><button id="show-offers" aria-controls="offers-view" aria-pressed="false">福利羊毛</button><button id="show-channels" aria-controls="channels-view" aria-pressed="false">第三方渠道</button><button id="show-mine" aria-controls="mine-view" aria-pressed="false">我的优惠 <span id="mark-count">0</span></button></nav>
+<aside class="rules"><div><strong>地区与币种</strong><p>默认美国网页公开美元价，美国资格并非你的默认资格。按所在地筛优惠，不以界面语言或 IP 推断资格。</p></div><label>报价显示<select id="currency"><option value="orig">原始币种</option><option value="usd">美元基准</option><option value="cny">人民币参考价</option></select></label></aside>
+<section id="offers-view" aria-labelledby="show-offers" hidden>
+<div class="section-intro"><h2>福利羊毛</h2><p>看试用、折扣、赠额和合作权益。不把套餐的常规用量或年付价当限时优惠。到期活动留在历史区。</p></div>
+<section class="filters" aria-label="筛选优惠">
+<label class="search">搜索优惠<input id="oq" type="search" placeholder="如 黑五、学生、邀请码"></label>
+<label>产品<select id="op"></select></label><label>类型<select id="ok"></select></label>
+<label>活动状态<select id="os"></select></label><label>证据<select id="oe"></select></label>
+<label>适用地区<select id="or"></select></label><label>资格条件<select id="oc"></select></label>
+<label>标记<select id="om"></select></label><label>截止时间<select id="od"></select></label><label>排序<select id="sort"></select></label><button id="reset-o">重置筛选</button>
+</section>
+<div class="context"><p id="ocount" role="status"></p><p id="saved">标记只保存在当前浏览器，不会公开给其他访客，也不跨设备同步。</p></div>
+<div class="results" id="results"></div>
+<details id="historical" class="panel"><summary>已结束与历史优惠 <span id="hist-count"></span></summary><div class="results" id="hist-results"></div></details>
+<details class="panel" id="check-panel"><summary>逐产品核验与缺口</summary><div id="coverage" class="results"></div></details>
+</section>
+<section id="plans-view" aria-labelledby="show-plans">
+<div class="section-intro"><h2>官方订阅</h2><p>查常规价、官方权益和用量，可选 2–4 档并排比。第三方数据另列，不替代官方配额。</p></div><div class="section-mode" role="group" aria-label="订阅资料分类"><button id="mode-catalog" type="button" aria-pressed="true">套餐与官方额度</button><button id="mode-review20" type="button" aria-controls="review20-panel" aria-pressed="false">20 美元档横评</button><button id="mode-research" type="button" aria-pressed="false">ModelDial 与实际用量案例</button><button id="mode-calculator" type="button" aria-pressed="false">模型倍率换算</button></div><div id="catalog-panel"><div class="product-shortcuts" id="product-shortcuts" aria-label="按产品浏览"></div>
+<section class="filters" aria-label="筛选套餐">
+<label class="search">搜索套餐<input id="pq" type="search" placeholder="如 Claude Code、研究、积分"></label><label>产品<select id="pp"></select></label>
+<label>用途<select id="pu"></select></label><label>价格区间<select id="pr"></select></label><label>计费方式<select id="pb"></select></label><label>档位<select id="pt"></select></label><button id="reset-p">重置筛选</button>
+</section>
+<div class="compare panel"><div class="compare-head"><h3>对照清单</h3><button id="clear-compare">清空对比</button></div><p id="compare-status" aria-live="polite"></p><div id="compare-picks"></div><div id="compare-results"></div></div>
+<p id="pcount" class="context" role="status"></p><div id="product-overview"></div><div class="results" id="plans"></div></div>
+<section id="review20-panel" hidden aria-labelledby="review20-title">
+ <div class="review20-intro">
+  <h3 id="review20-title">20 美元档横评</h3>
+  <p>核验 <time datetime="2026-11-29">2026-11-29</time> · 比较约 US$15–22 的常规月付档及同量级人民币档，以日常和持续编程为主要用途。</p>
+  <p class="links"><a href="#review20-cn">国内 ¥100–200 横评</a><a href="#review20-picks">查看两项首选</a></p>
+ </div>
+ <aside class="method" aria-labelledby="review20-method">
+  <h4 id="review20-method">额度怎么看</h4>
+  <p><b>官方额度</b>来自厂商规则和帮助页。<b>公开实测</b>来自实际账户、表计或任务记录。<b>第三方估算</b>来自标明日期的 ModelDial 快照、实测外推或按官方费率换算。</p>
+  <p>API 等值按对应模型标价折算。缓存、推理强度和工作负载都会改变扣量，跨模型金额与 token 数只能辅助判断。共享额度按选用模型消耗，多个模型的估算只能择一参考。</p>
+ </aside>
+ <h4 class="review20-subhead">编程主力套餐</h4>
+ <div class="review20-rows" id="review20-core"></div>
+ <h4 class="review20-subhead">同价的云模型、研究与自动化套餐</h4>
+ <div class="review20-rows" id="review20-related"></div>
+ <section class="review20-benchmark" aria-labelledby="review20-bench-title">
+  <h4 id="review20-bench-title">模型和开发工具一起测</h4>
+  <p>Terminal‑Bench 4.1 分别用各家的开发工具跑终端任务。以下是不同模型与工具组合的点估计，误差区间有重叠。</p>
+  <dl class="review20-scores">
+   <div><dt>Opus 5.5 · Claude Code</dt><dd><strong>65.8%</strong><small>Max · 2026-09-22</small></dd></div>
+   <div><dt>GPT‑6.2 Astra · Codex</dt><dd><strong>62.1%</strong><small>Max · 2026-11-17</small></dd></div>
+   <div><dt>GPT‑6.2 Sol · Codex</dt><dd><strong>61.5%</strong><small>Max · 2026-11-17</small></dd></div>
+   <div><dt>Gemini 4 Neon · Antigravity CLI</dt><dd><strong>61.2%</strong><small>Xhigh · 2026-11-18</small></dd></div>
+  </dl>
+  <p class="links"><a href="https://www.tbench.ai/?efforts=all&amp;version=4.1" target="_blank" rel="noopener noreferrer">Terminal‑Bench 4.1 原榜</a></p>
+ </section>
+ <section id="review20-cn" aria-labelledby="review20-cn-title">
+  <div class="review20-intro">
+   <h4 id="review20-cn-title">国内 ¥100–200 编程套餐横评</h4>
+   <p>核验 <time datetime="2026-11-29">2026-11-29</time> · 按中国大陆个人官网月付价比较，纳入 ¥99 的价位下沿。实测注明档位和采样日，按其他档位外推的数字放在估算栏。</p>
+   <p><b>国内通用首选改为百炼 Standard。</b> 每月多 ¥21 换来多模型切换和更灵活的月池。明确要主用 GLM‑5.4，或习惯在智谱非高峰时段开发，仍优先看 GLM Lite。</p>
+  </div>
+  <div class="review20-rows" id="review20-domestic"></div>
+  <section class="review20-benchmark" aria-labelledby="review20-cn-same-title">
+   <h5 id="review20-cn-same-title">选同一个 GLM‑5.3，三档大约能跑多少</h5>
+   <p>2026-11-29 按规则推算。假设 token 构成为 95% 缓存读、4% 普通输入、1% 输出，用满所有额度且只跑该模型。智谱按每月 52 ÷ 12 周折算。百炼按官方示例与表计样本取 100 Credits ≈ ¥1 模型用量，普通输入、缓存读、输出分别按 ¥8、¥2、¥28／百万 token。方舟按 4.5 AFP／万 token，三档均只计算模型用量。</p>
+   <dl class="review20-scores review20-cn-scores">
+    <div><dt>智谱 GLM Lite</dt><dd><strong>2.03–4.07 亿</strong><small>月均 token · 全高峰至全非高峰</small></dd></div>
+    <div><dt>百炼 Standard</dt><dd><strong>约 3.20 亿</strong><small>每订阅月 token · 标准费率</small></dd></div>
+    <div><dt>方舟 Agent Plan Medium</dt><dd><strong>约 2.22 亿</strong><small>每订阅月 token · 另受 5 小时和周限</small></dd></div>
+   </dl>
+   <p>这个负载下，智谱如果大多在非高峰用，单跑 GLM‑5.3 的月均额度仍可能更高。换模型、缓存率或时段后，这组数也会变。</p>
+   <p class="links"><a href="https://docs.bigmodel.cn/cn/coding-plan/overview" target="_blank" rel="noopener noreferrer">智谱公式</a><a href="https://help.aliyun.com/zh/model-studio/glm-5-3" target="_blank" rel="noopener noreferrer">百炼 GLM‑5.3 费率</a><a href="https://www.alibabacloud.com/help/zh/model-studio/token-plan-usage-quota" target="_blank" rel="noopener noreferrer">百炼 Credits 示例</a><a href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-afp-credits-billing-rules" target="_blank" rel="noopener noreferrer">方舟 AFP 公式</a></p>
+  </section>
+  <p class="review20-cn-models">模型也会改变排序。11 月 24 日的 Bug Hunt Bench 榜单快照中，DeepSeek V4.1 Flash 1017、Kimi K3.1 Pro 和 GLM‑5.4 在 105 个回植缺陷上的公开成绩分别为 42.7、36、28。结果只代表各自的测试组合与端点，订阅的实际表现还取决于所选客户端和服务路由。 <a href="https://github.com/phuryn/bug-hunt-bench" target="_blank" rel="noopener noreferrer">榜单与原始记录</a></p>
+ </section>
+ <section id="review20-picks" aria-labelledby="review20-picks-title">
+  <h4 id="review20-picks-title" class="review20-subhead">综合推荐</h4>
+  <div class="review20-pick-grid">
+   <article class="review20-pick">
+    <p class="review20-pick-label">综合首选</p><h5>Claude Pro</h5>
+    <p>US$20 月付即可用 Opus 5.5。Wokey 同期样本显示，它的周用量优于 Codex Plus，且 Claude Code 可以把项目规则、测试、代码审查和子代理组织成可复用的流程。适合把 AI 编程当日常主力。</p>
+    <p class="links"><a href="https://wokey.ai/coding-plan-comparison" target="_blank" rel="noopener noreferrer">11 月 23 日用量实测</a><a href="https://code.claude.com/docs/en/features-overview" target="_blank" rel="noopener noreferrer">Claude Code 工具文档</a></p>
+   </article>
+   <article class="review20-pick">
+    <p class="review20-pick-label">中国大陆官方可购首选</p><h5>百炼 Token Plan Standard</h5>
+    <p>¥139／月，适合持续、多模型开发。80,000 Credits 按月使用，能在 DeepSeek、Qwen 和其他模型间切换。固定主用 GLM‑5.4 时，¥118／月的智谱 GLM Lite 更直接。</p>
+    <p class="links"><a href="#review20-cn">看国内七档依据</a><a href="https://help.aliyun.com/zh/model-studio/token-plan-personal-overview" target="_blank" rel="noopener noreferrer">百炼官方套餐</a><a href="https://docs.bigmodel.cn/cn/coding-plan/overview" target="_blank" rel="noopener noreferrer">智谱官方套餐</a></p>
+   </article>
+  </div>
+ </section>
+</section>
+<section id="research-panel" hidden aria-label="第三方用量参考">
+<aside class="method"><h3>同模型、同窗口，再比较</h3><p>ModelDial 以实测和公开样本做估算。这不是厂商承诺，也不是账户里能领的 API 余额。周池的平均月按 52 ÷ 12 折算；共同预算只允许择一或按比例使用。不要把几个模型的结果相加。</p><p><b>先选工具，再看表计：</b>Codex 不等于 Pro Chat，Antigravity 不等于 Gemini 网页或 Flow；缓存以及推理设置会让相同 token 数耗掉不同额度。</p><ul>
+<li><b>只比 $10 编程档：</b>先筛 DeepSeek V4.1 Flash 1017，对照 OpenCode Go、Command Code GOAT、OpenDesign Go。ModelDial 月均领先不等于单次任务更便宜；再看 5 小时窗口与时段折扣。</li>
+<li><b>犹豫 Claude Max／Ultra：</b>同价的总 token 不是同量的 Fable；看两个窗口和长上下文缓存的实测，不把一个账户的波动当普遍缩水。</li>
+<li><b>同看多个 Agent：</b>Grok Bot、Grok、Cursor 同池；若编程是主用途，预留 Bot 例行任务额度。</li>
+</ul><p><a href="https://modeldial.com/subscriptions?currency=USD&amp;period=month&amp;view=insights" target="_blank" rel="noopener noreferrer">打开 ModelDial 原表、方法和来源</a></p></aside>
+<section class="filters">
+<label>搜索数据<input id="rq" type="search" placeholder="如 Opus、缓存、5 小时"></label><label>产品<select id="rp"></select></label><label>模型<select id="rm"></select></label><label>收录范围<select id="r-scope"></select></label><label>市场<select id="r-region"></select></label><label>证据类型<select id="rk"></select></label><label>排序<select id="rs"></select></label>
+</section>
+<p id="r-count" class="context" role="status"></p><p class="note">扩展目录与原套餐可一起筛选。同档不同地区单列；ModelDial 显示美元，不表示当地按美元结算。对照列另标已查到的官方报价。</p><p id="r-limit" class="note"></p>
+<div id="r-estimates"></div><div id="r-cases" class="results"></div>
+</section>
+<section id="calculator-panel" hidden aria-labelledby="calc-title">
+<div class="section-intro"><h3 id="calc-title">把典型样本换算成你想用的模型</h3><p>一次只显示一个模型。结果是同预算、同类负载下的月均参考，不是官方额度；共享池不能把几个模型的数字相加。</p></div>
+<section class="filters" aria-label="换算选项">
+<label>平台<select id="calc-provider"></select></label><label>套餐<select id="calc-plan"></select></label><label>ModelDial 基准<select id="calc-anchor"></select></label><label>目标模型<select id="calc-model"></select></label>
+<label id="calc-context-label" hidden>上下文<select id="calc-context"></select></label>
+<label id="calc-mix-label" hidden>Copilot 用量构成<select id="calc-mix"></select></label></section>
+<div id="calc-output" aria-live="polite" aria-atomic="true"></div>
+</section>
+</section>
+<section id="channels-view" aria-labelledby="show-channels" hidden>
+<div class="section-intro"><h2 id="tc-title">第三方渠道</h2><p>只有能读到具体规格和价格的原店商品页才列报价。没有核实的库存、条款不作保证。超过 7 天的记录标待复核。</p></div>
+<details id="tc-shops" class="panel tc-shop-directory">
+<summary>店铺入口与完整外部目录</summary>
+<p>店铺入口与原商品报价分开。原店能打开，不代表每个商品有货或值得购买；只核入口、访问受限和没有可报价商品的店也可保留。商家自称的“官方”不代表得到品牌授权。</p>
+<p class="links"><a href="https://priceai.cc/channels?scope=merchants" target="_blank" rel="noopener noreferrer">打开 PriceAI 完整商家目录</a></p>
+<p class="note">在 PriceAI 选择「卡网商家」，打开「已过滤自建卡网」开关并确认显示全部，再用「继续加载商家」翻页。2026-11-28 云浏览器观察到 955 家，是 PriceAI 当时显示的目录计数，不是这里的实核店铺数。本站只列独立核对的入口和原商品事实，不复制其数据库。</p>
+<section class="filters" aria-label="筛选店铺入口"><label>搜店名或域名<input type="search" id="tc-shop-search" placeholder="例如：小久、16688"></label><label>平台<select id="tc-shop-platform"><option value="">全部平台</option></select></label></section>
+<p id="tc-shop-count" class="note" role="status"></p><ul id="tc-shop-list" class="tc-shop-list"></ul>
+</details>
+<p id="tc-official" class="links"></p><aside id="tc-perplexity-method" class="method"><h3>先用官价做基准</h3><p>美国网页口径：Pro $20/月或 $200/年，Max $200/月或 $2,000/年；有资格的学生和教师可在官网核验 Education Pro，月付 $10。<a href="https://www.perplexity.ai/hub" target="_blank" rel="noopener noreferrer">Pro</a> · <a href="https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max" target="_blank" rel="noopener noreferrer">Max</a> · <a href="https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro" target="_blank" rel="noopener noreferrer">教育价</a></p><p>便宜的 CDK 不一定是官方礼品卡。<a href="https://www.perplexity.ai/en-GB/hub/legal/terms-of-service" target="_blank" rel="noopener noreferrer">Perplexity 条款</a>限制转售推广码，除非获授权；不能凭价格断定某张码的来源。不要把密码、验证码或私密文件交给第三方。</p></aside>
+<aside id="tc-devin-method" class="method" hidden><h3>先分清 Devin 套餐和卖家所说的「美元额度」</h3><p><a href="https://devin.ai/pricing" target="_blank" rel="noopener noreferrer">Cognition 官方</a>：Pro $20/月、Max $200/月；包含用量按日或周刷新，付费档可另买用量并按 API 价格消耗。Max 的 $200 是月费，不是附送 $200 余额。<a href="https://docs.devin.ai/admin/billing/self-serve" target="_blank" rel="noopener noreferrer">Teams</a> 是每月 $80 的团队固定费（最多 100 人），每月 $80 计入团队共享用量池，不是每席单独给额度。</p><p>卖家的短期成品号、按某模型价格折算的用量、额外购买的用量，是三回事。未核实「额外 $28–30 / $200」是官方活动，也不把卖家等值说法当可转移余额。不要给卖家密码、验证码、会话凭据；成品号尤其不宜绑定私有仓库或组织权限。</p></aside>
+
+<section class="filters" aria-label="筛选第三方渠道">
+<label>产品<select id="tc-brand"></select></label>
+<label class="search">搜店铺或商品<input type="search" id="tc-q" placeholder="比如：年卡、Pro、质保"></label>
+<label>平台<select id="tc-platform"><option value="">全部</option><option value="16688">16688</option><option value="ldxp">链动小铺</option><option value="yunmao">云猫寄售</option><option value="independent">独立站</option><option value="authorized">官方授权零售</option></select></label>
+<label>档位<select id="tc-tier"><option value="">全部</option></select></label>
+<label>服务期<select id="tc-term"><option value="">全部</option></select></label>
+<label>交付<select id="tc-delivery"><option value="">全部</option><option value="own">自有账号开通</option><option value="code">兑换码／礼品卡</option><option value="shared">共享号</option><option value="account">成品号</option><option value="seat">团队席位</option><option value="unknown">待确认</option></select></label>
+<label>币种<select id="tc-currency"><option value="">全部（不混比）</option></select></label>
+<label>记录状态<select id="tc-state"><option value="">全部原页报价</option><option value="stock">仅原页明确有货</option><option value="live">有货或有下单入口</option><option value="other">缺货／库存不明／逾期</option></select></label>
+<label>我的偏好<select id="tc-profile"><option value="">全部原页报价</option><option value="own">明确为自有账号开通</option><option value="clear">交付明确，可纳入比较</option></select></label>
+<label>排序<select id="tc-sort"><option value="evidence">证据质量优先</option><option value="price">同规格下按标价</option></select></label>
+<button id="tc-reset" type="button">清除筛选</button></section>
+<p id="tc-scope" class="note"></p><p id="tc-count" class="context" role="status"></p><p id="tc-platform-count" class="note"></p><p id="tc-compare-note" class="note"></p><div id="tc-results" class="results"></div>
+<details class="panel"><summary>逐页核验记录与访问限制（不计入报价）</summary><div id="tc-audit-rows"></div></details>
+<details class="panel"><summary>怎么核验和比较？</summary><p>比价站只用来找原页。打不开、遇验证、目录无对应商品和只见快照不算在售；确认不存在的商品移出，不保留旧报价。原店对库存、质保和交付的声明未经试单。别向第三方交出验证码、密码、会话凭据或银行卡。</p><p>同档位、币种、期限、交付类型不同的报价不直接比；USDT 不当 USD，额外费用和区域限制回原页核对。覆盖范围是能定位和公开核对的页面，不是所有在售商家。</p></details>
+</section>
+<section id="mine-view" aria-labelledby="show-mine" hidden>
+<div class="section-intro"><h2>我的优惠</h2><p>已领取、不符合条件和待核实都在这里。改回「未处理」即可清除。</p></div>
+<label class="solo">筛选我的标记<select id="mine-filter"></select></label>
+<p id="mcount" class="context" role="status"></p><div class="results" id="my-results"></div>
+</section>
+<footer>
+<details class="panel" id="review"><summary>复查记录与更新</summary><p>记录核对过的来源、影响范围和核验日期。变化确认后才发布；没有变化不改优惠和价格。</p><ul id="review-list"></ul></details>
+<details class="panel update" id="updates"><summary>优惠更新与数据备份</summary>
+<p>官网核验后可用 JSON 更新当前浏览器的优惠，或把同一批结构化数据发布到网站。追加或修订须按稳定 ID 合并，已领取等标记不会被导入覆盖。每条记录都有核验日；打开页面时按截止时间更新状态。网页本身不抓取，定期复查由独立任务进行；不会替你领取或下单。</p>
+<div class="tools-row"><button id="export-data">导出优惠数据</button><button id="export-marks">备份我的标记</button><button id="clear-import">撤销本地优惠更新</button></div>
+<label class="import-label">导入优惠更新（JSON）<input id="import-data" type="file" accept="application/json,.json"></label>
+<label class="import-label">恢复标记备份（保留此浏览器同 ID 的现有标记）<input id="import-marks" type="file" accept="application/json,.json"></label>
+<p id="update-status" role="status"></p>
+</details>
+<p>汇率：<a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html" target="_blank" rel="noopener noreferrer">中国外汇交易中心</a> 2026-12-10 参考中间价 US$1 ≈ ¥6.7053。人民币仅为换算，不是官方人民币售价；非美元报价保留原币，不补猜汇率。税、汇差和应用商店定价以结账为准。明确截止时点同时保留原时区；仅日期以截止日为准，不猜小时。</p>
+<p><a href="https://modeldial.com/subscriptions" target="_blank" rel="noopener noreferrer">ModelDial</a> 用于套餐和额度交叉参考；第三方估算独立呈现，不算可兑现 API 赠额。</p>
+</footer>
+</main><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a707af65fdff7a99',t:'MTc5ODM2Nzc5Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a707af65fdff7a99',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

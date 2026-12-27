@@ -1,0 +1,22 @@
+.provider-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 16px}
+.provider-index a{min-width:0;display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.provider-index a:hover,.provider-index a:focus-visible{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.provider-index strong{display:block;font-size:1.12rem;color:var(--accent)}
+.provider-index span{display:block;margin-top:.24rem;color:var(--muted);font-size:.92rem}
+.provider-page{max-width:1050px}
+.provider-crumb{gap:.45rem 1rem}
+.provider-crumb a{padding:.35rem 0;color:var(--accent);font-weight:650}
+.provider-block{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:16px 0;padding:clamp(.85rem,3vw,1.6rem);overflow-wrap:anywhere}
+.provider-block h2{margin:0 0 .6rem;font-size:clamp(1.25rem,3vw,1.65rem);line-height:1.35}
+.provider-block p{margin:.65rem 0}
+.provider-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:.9rem 0}
+.provider-metrics article{background:var(--bg);padding:.75rem;border:1px solid var(--line);border-radius:10px}
+.provider-metrics b,.provider-metrics span{display:block}.provider-metrics b{color:var(--accent);font-size:1.14rem}.provider-metrics span{margin-top:.25rem}
+.provider-scroll{overflow:auto;max-width:100%;margin:.85rem 0;border:1px solid var(--line);border-radius:10px}
+.provider-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.provider-scroll table{border-collapse:collapse;width:100%;min-width:40rem;table-layout:auto;margin:0}
+.provider-scroll caption{text-align:left;font-weight:700;padding:.65rem .8rem;color:var(--accent)}
+.provider-scroll th,.provider-scroll td{padding:.5rem .7rem;text-align:left;border-top:1px solid var(--line);white-space:normal;vertical-align:top;font-size:.93rem}
+.provider-scroll thead{background:var(--bg)}
+.provider-note{color:var(--muted);font-size:.92rem}
+@media(max-width:620px){.provider-metrics{grid-template-columns:1fr}.provider-index{gap:8px}.provider-index a{padding:8px 9px}.provider-scroll table{min-width:34rem}}
