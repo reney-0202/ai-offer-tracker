@@ -1,6 +1,45 @@
 window.REVIEW_LOG=[
   {
     "date": "2026-12-27",
+    "area": "存量未核条目滚动复核与新公开活动补充（补充批次）",
+    "summary": "在早间迁移复核基础上补核尚未覆盖的非结束条目与模真真公开线索（均回官方页核实）：① 经官方页核验刷新 checked 至今日：OpenDesign Go/Plus/Pro/Max 月付首月八折 4 条（go.open-design.ai 价格卡仍标 20% off 1st mo）、Claude Team 科研优惠（官方 PDF 补全 $0/$180 年付与 12 个月促销期、10,000 名额上限，因余量不可查保留「有效性待确认」）、Asari AI 赠额（官网首页与定价页已撤 $20／12-31 文案，改为表单申请项目赠额，控制台未登录核，标「有效性待确认」）；② 归档已结束（保留原 ID 与本地标记）：第三方索引「PayPal 免费一年」辨别条目（PayPal 官方公告原文 Offer valid through 12/31/2025，补 lastDay 2025-12-31）与 OpenDesign 旧「年付 MAGI-2／GLM-5.4 各 7 天」（官网已被 Year-End Sale 规则取代且 Go/Plus 不再含不限量，现行权益由 opendesign-year-end-26 承接）；③ 新增 3 条官方已核验公开活动：微信云开发小程序成长计划二期（10 亿 Token＋10 万张生图，至 12-31，注明 12-24 起来源治理限制）、超算互联网新用户 1 亿 Tokens（至 12-31 23:59 北京时间，需客户端领取且赠额用完自动扣现金余额）、Entrim 新客 $10 API 赠额（公开页未列有效期与绑卡细则，如实注明未核实）。④ 未核成保留原 checked：ForgeHacks（Devpost 403，原 ends 今日 12:00 EST 到期自动归历史）、Perplexity Education Pro（帮助中心 403）、Meshy 年付码与 Z-Axis（403）、WorkBuddy Flash 1214 限免（官网首页无文案且 X 原帖 403）、OpenDesign $0.50 新工作区赠额（billing 帮助页 403、go 页未见该文案）；豆包教师、七牛 Conatus、LightVela 等官方页为纯 JS 空壳未新增。",
+    "links": [
+      [
+        "OpenDesign Go 官方价格与年末活动",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "Claude 科研团队优惠官方条款 PDF",
+        "https://assets.claude.com/b3ac6131d93238f575e0f80bccf0a8c3ce8d3442.pdf"
+      ],
+      [
+        "PayPal 官方历史公告（有效期至 2025-12-31）",
+        "https://about.pypl.com/news-details/2025/Skip-the-Waitlist-PayPal-and-Venmo-Users-Offered-Early-Access-to-Perplexitys-New-Comet-Browser-with-Free-Perplexity-Pro-Subscription/default.aspx"
+      ],
+      [
+        "Asari AI 官方定价页",
+        "https://asari.ai/pricing"
+      ],
+      [
+        "腾讯云开发小程序成长计划官方文档",
+        "https://docs.cloudbase.net/ai/ai-inspire-plan"
+      ],
+      [
+        "超算互联网官方活动页",
+        "https://www.scnet.cn/home/subject/double11/index.html"
+      ],
+      [
+        "Entrim 官方定价页",
+        "https://entrim.ai/pricing"
+      ],
+      [
+        "模真真公开数据仓（线索来源）",
+        "https://github.com/mozhenzhen/ai-pricing-and-free-quota"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-27",
     "area": "独立迁移后首次全站复核与数据更新",
     "summary": "原 ChatGPT 工作区站点自 2026-12-19 后未再更新；本次迁出到独立静态站（保留全部原有优惠 ID 与浏览器标记兼容）。本轮 77 条记录经 2026-12-27 官方页/官方文档核验刷新日期（含新增官方活动），合并后库内共 134 条（当前/待确认/未开始 82 条，历史已结束 52 条）。主要变更：确认结束并归档 Manus 黑五及定向、Google 黑五非订阅档、OpenDesign 黑五、Luxor $250（官方标 ended）、DreamTo Nano Banana 免费（官方 FAQ 称不免费）、Burn The Chat 赞助申领、SubQ 旧限免（改 5 折）、Workspace 旧五折、OpenKodo 旧 $99 Max 八折（原页 404 且套餐改版）。修正规则/价格：Movistar 改前 6 个月 €16.80、OpenRouter Mistral 5 Nano 标准线五折价变为 $0.05775/$0.165、River 免费扩为分享 traces 用 Kimi 3.1 Pro 与 DeepSeek V4.1 Flash、腾讯 TokenHub 按 12-24 文档补全、OpenKodo 年末倒计时说明、xAI 推荐补美国地区限制。新增官方核验活动：Claude 年末 2 倍用量（至 2027-01-03 16:00 PT；一次性重置已于 12-24 过期）与免费贴纸包、Kiro 赠 10,000 积分（至 12-31 23:59 UTC）、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与每日开门折扣、Vercel $10 Holiday Bundle、OpenAI Codex for Open Source、Upstage Solar Mini 4.5 API 七折、OpenKodo 圣诞年付与充赠、Slapjam FinalForge 赠额、Command Code 模型 Deals、Qoder 六条现行官方活动。对官网返回 403/SPA 空壳或仅有第三方汇总的少数条目保留原核验日或明确标「待核实」，未伪造核验时间。套餐总表 catalog 未做全量重核，顶部套餐核验日保留原值。",
     "links": [

@@ -831,7 +831,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "asari-deepseek-flash-credit-26",
     "e": "events",
-    "checked": "2026-12-11",
+    "checked": "2026-12-27",
     "evidence": "官方已核验",
     "fixed": "有效性待确认",
     "links": [
@@ -856,10 +856,11 @@ window.PUBLISHED_OFFERS = [
     "title": "Asari AI · $20 DeepSeek V4.1 Flash API 额度",
     "kind": "API 赠额",
     "host": "Asari AI",
-    "first": "官网目前标 $20，不沿用较早的 $100。用于其 DeepSeek V4.1 Flash 推理 API，不是现金。",
-    "renew": "非订阅续费折扣。",
-    "duration": "官网标至 12 月 31 日，未公布时区与美东截止时刻。",
-    "dateText": "官网标至 12 月 31 日，未公布时区与美东截止时刻。",
+    "first": "官网首页与价格页当前已不再公开展示「$20 注册赠额」，顶部横幅改为「Share what you’re building for free credits!」项目申请入口；原 $20 是否仍向新注册发放须以登录控制台实际到账为准。",
+    "renew": "非订阅续费折扣。当前公开定价页列 DeepSeek V4.1 Flash Ultrafast 输入 $0.35／缓存 $0.007／输出 $1.40 每百万 tokens，Flex 输入 $0.05／缓存 $0.0025／输出 $0.49（标 Early access discount pricing）。",
+    "duration": "原条目记官网标至 12 月 31 日；2026-12-27 公开页已撤下该赠额金额与截止日期文案。",
+    "dateText": "原标 2026-12-31；2026-12-27 官网公开页已不见该截止日期与 $20 文案",
+    "note": "2026-12-27 复核 asari.ai/ 与 asari.ai/pricing（均 HTTP 200）：页面全文无 $20 注册赠额或 12 月 31 日赠额截止字样，仅顶部链接至 Google 表单的项目赠额申请（forms.gle/w8XD852QyL8R7bLa6）。platform.asari.ai 为登录后应用未能核实到账规则，故不武断判已结束，保留 lastDay 并标有效性待确认。",
     "eligible": "名额有限；未公布余量、领取顺序、地区、新老账号、IP 或绑卡条件。打开控制台不代表已到账。",
     "lastDay": "2026-12-31"
   },
@@ -4091,5 +4092,472 @@ window.PUBLISHED_OFFERS = [
     "note": "官方 Pricing & Limits 页 Deals 区原文：while the stealth preview lasts / until 00:00 UTC on January 5（deals 区同时注明 stealth preview）。",
     "ends": "2027-01-05T00:00:00Z",
     "steps": "在 Command Code 模型选择器中选用 crux-alpha:free。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "od-first-10",
+    "e": "design",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "OpenDesign Go 官方价格",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenDesign 账单规则",
+        "https://open-design.ai/help/billing/"
+      ]
+    ],
+    "packs": [
+      "od-10"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "新用户"
+    ],
+    "claim": "https://go.open-design.ai/",
+    "title": "OpenDesign Go 首月八折",
+    "kind": "首期折扣",
+    "host": "OpenDesign / nexu-io",
+    "first": [
+      {
+        "value": 8,
+        "currency": "USD",
+        "period": "首月"
+      }
+    ],
+    "renew": [
+      {
+        "value": 10,
+        "currency": "USD",
+        "period": "之后每月"
+      }
+    ],
+    "regular": "US$10／月（同一网页月付周期）。",
+    "duration": "首个计费月",
+    "billing": "仅月付首期；年付常规优惠另列。",
+    "auto": "第二月按正常价续费。",
+    "cancel": "Cloud 卡片 Manage 管理当前工作区订阅。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "不能与年度报价叠加。",
+    "dateText": "未公布截止日",
+    "note": "2026-12-27 复核 go.open-design.ai 官方价格区月付卡片仍标「20% off 1st mo, then $10/mo」（首月 $8，次月起每月 10）。",
+    "eligible": "符合资格的首次购买月付账号；按账单选定工作区。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "od-first-20",
+    "e": "design",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "OpenDesign Go 官方价格",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenDesign 账单规则",
+        "https://open-design.ai/help/billing/"
+      ]
+    ],
+    "packs": [
+      "od-20"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "新用户"
+    ],
+    "claim": "https://go.open-design.ai/",
+    "title": "OpenDesign Go Plus 首月八折",
+    "kind": "首期折扣",
+    "host": "OpenDesign / nexu-io",
+    "first": [
+      {
+        "value": 16,
+        "currency": "USD",
+        "period": "首月"
+      }
+    ],
+    "renew": [
+      {
+        "value": 20,
+        "currency": "USD",
+        "period": "之后每月"
+      }
+    ],
+    "regular": "US$20／月（同一网页月付周期）。",
+    "duration": "首个计费月",
+    "billing": "仅月付首期；年付常规优惠另列。",
+    "auto": "第二月按正常价续费。",
+    "cancel": "Cloud 卡片 Manage 管理当前工作区订阅。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "不能与年度报价叠加。",
+    "dateText": "未公布截止日",
+    "note": "2026-12-27 复核 go.open-design.ai 官方价格区月付卡片仍标「20% off 1st mo, then $20/mo」（首月 $16，次月起每月 20）。",
+    "eligible": "符合资格的首次购买月付账号；按账单选定工作区。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "od-first-100",
+    "e": "design",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "OpenDesign Go 官方价格",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenDesign 账单规则",
+        "https://open-design.ai/help/billing/"
+      ]
+    ],
+    "packs": [
+      "od-100"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "新用户"
+    ],
+    "claim": "https://go.open-design.ai/",
+    "title": "OpenDesign Go Pro 首月八折",
+    "kind": "首期折扣",
+    "host": "OpenDesign / nexu-io",
+    "first": [
+      {
+        "value": 80,
+        "currency": "USD",
+        "period": "首月"
+      }
+    ],
+    "renew": [
+      {
+        "value": 100,
+        "currency": "USD",
+        "period": "之后每月"
+      }
+    ],
+    "regular": "US$100／月（同一网页月付周期）。",
+    "duration": "首个计费月",
+    "billing": "仅月付首期；年付常规优惠另列。",
+    "auto": "第二月按正常价续费。",
+    "cancel": "Cloud 卡片 Manage 管理当前工作区订阅。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "不能与年度报价叠加。",
+    "dateText": "未公布截止日",
+    "note": "2026-12-27 复核 go.open-design.ai 官方价格区月付卡片仍标「20% off 1st mo, then $100/mo」（首月 $80，次月起每月 100）。",
+    "eligible": "符合资格的首次购买月付账号；按账单选定工作区。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "od-first-200",
+    "e": "design",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "OpenDesign Go 官方价格",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenDesign 账单规则",
+        "https://open-design.ai/help/billing/"
+      ]
+    ],
+    "packs": [
+      "od-200"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "新用户"
+    ],
+    "claim": "https://go.open-design.ai/",
+    "title": "OpenDesign Go Max 首月八折",
+    "kind": "首期折扣",
+    "host": "OpenDesign / nexu-io",
+    "first": [
+      {
+        "value": 160,
+        "currency": "USD",
+        "period": "首月"
+      }
+    ],
+    "renew": [
+      {
+        "value": 200,
+        "currency": "USD",
+        "period": "之后每月"
+      }
+    ],
+    "regular": "US$200／月（同一网页月付周期）。",
+    "duration": "首个计费月",
+    "billing": "仅月付首期；年付常规优惠另列。",
+    "auto": "第二月按正常价续费。",
+    "cancel": "Cloud 卡片 Manage 管理当前工作区订阅。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "不能与年度报价叠加。",
+    "dateText": "未公布截止日",
+    "note": "2026-12-27 复核 go.open-design.ai 官方价格区月付卡片仍标「20% off 1st mo, then $200/mo」（首月 $160，次月起每月 200）。",
+    "eligible": "符合资格的首次购买月付账号；按账单选定工作区。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "cl-scientists-26",
+    "e": "claude",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "有效性待确认",
+    "links": [
+      [
+        "Anthropic 科研团队活动条款（PDF）",
+        "https://assets.claude.com/b3ac6131d93238f575e0f80bccf0a8c3ce8d3442.pdf"
+      ]
+    ],
+    "packs": [
+      "cl-team-standard",
+      "cl-team-premium"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "企业资格",
+      "定向资格"
+    ],
+    "claim": "https://assets.claude.com/b3ac6131d93238f575e0f80bccf0a8c3ce8d3442.pdf",
+    "title": "Claude Team 科研团队优惠",
+    "kind": "教育福利",
+    "host": "Anthropic",
+    "first": "官方 PDF 促销价（税前）：Standard $0／席／月或 $0／席／年；Premium $15／席／月或 $180／席／年。",
+    "renew": "促销期（12 个月）结束后自动按届时常规价续费，除非提前取消；超额用量与 API 不含促销折扣，按标准价另计。",
+    "regular": "同地区官方常规方案见订阅对比",
+    "duration": "促销价有效期为 12 个月，自注册日与活动上线日两者较晚之日起算。",
+    "billing": "参见对应套餐",
+    "auto": "续费／取消以领取渠道为准",
+    "cancel": "在原购买渠道管理及取消，提前核对下一笔扣费时间。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "未公开，勿假定可叠加。",
+    "dateText": "条款未给固定截止日；初始限量 10,000 名且官方可随时关闭",
+    "note": "2026-12-27 下载并读取官方 PDF 原文（Effective Aug 27, 2026）核对。条款第 3 节：促销价面向最初 10,000 名注册并核验的科学家，活动限时且官方可随时关闭；名额满或关闭后新注册可能适用其他定价。连续 90 天无合资格使用可能被终止促销价。因公开 PDF 无法查询实时剩余名额，保留「有效性待确认」。",
+    "eligible": "经认证高校或非营利研究机构的 PI（首席研究员）或同等负责人，限自然科学、数学、计算机、工程及相关领域；营利企业、合同研究机构（CRO）与工业研发团队不符。PI 验证后可添加实验室成员（含博后、研究生与研究人员），1–25 席，每实验室限 1 个 Plan；需 Anthropic 账号与有效支付方式。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "p-index",
+    "e": "perplexity",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "已结束",
+    "links": [
+      [
+        "PayPal 官方历史条款",
+        "https://about.pypl.com/news-details/2025/Skip-the-Waitlist-PayPal-and-Venmo-Users-Offered-Early-Access-to-Perplexitys-New-Comet-Browser-with-Free-Perplexity-Pro-Subscription/default.aspx"
+      ],
+      [
+        "第三方索引（非兑换入口）",
+        "https://freeuntil.com/deadlines"
+      ]
+    ],
+    "packs": [
+      "p-pro"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "待核实"
+    ],
+    "title": "第三方索引里的「PayPal 免费一年」",
+    "kind": "合作试用",
+    "host": "Perplexity",
+    "first": "第三方索引仍偶有展示的「PayPal 送一年 Perplexity Pro」对应的是 PayPal 2025 年历史活动，现已不可新兑换。",
+    "renew": "不适用",
+    "regular": "同地区官方常规方案见订阅对比",
+    "duration": "原活动赠送 12 个月 Perplexity Pro（仅限当时合资格首次用户领取，现已结束）。",
+    "billing": "参见对应套餐",
+    "auto": "续费／取消以领取渠道为准",
+    "cancel": "在原购买渠道管理及取消，提前核对下一笔扣费时间。",
+    "platform": "不推荐跟着旧链接绑卡；以支付方条款为准。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "未公开，勿假定可叠加。",
+    "dateText": "PayPal 官方原活动兑换截止 2025-12-31（已结束）",
+    "note": "2026-12-27 读取 PayPal 官方公告原文核实：「Offer valid through 12/31/2025. First time users only. One per PayPal Account or Venmo Account.」。第三方索引若仍列出均属旧信息；本条改为已结束归档，保留原 ID 与浏览器本地标记。",
+    "eligible": "原条款限美国及部分市场首次 Perplexity 用户、每个 PayPal／Venmo 账户一次（2025-09-01 后注册的 PayPal 账户需等 30 天）。现已停止新领。",
+    "lastDay": "2025-12-31"
+  },
+  {
+    "excludeRegions": [],
+    "id": "od-annual-magi-glm-26",
+    "e": "design",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "已结束",
+    "links": [
+      [
+        "OpenDesign Go 活动 FAQ",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "Cloud API 的 MAGI-2 说明",
+        "https://open-design.ai/help/cloud-api/#generate-videos-with-magi-2"
+      ],
+      [
+        "MAGI-2 价表",
+        "https://go.open-design.ai/models/magi-2/"
+      ]
+    ],
+    "packs": [
+      "od-10",
+      "od-20",
+      "od-100",
+      "od-200"
+    ],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "现有付费",
+      "新用户",
+      "指定平台"
+    ],
+    "claim": "https://go.open-design.ai/",
+    "title": "OpenDesign 年付 · MAGI-2 与 GLM-5.4 各 7 天不限量",
+    "kind": "用量赠送",
+    "host": "OpenDesign / nexu-io",
+    "first": "原规则为合资格年付工作区 MAGI-2 视频与 GLM-5.4 各 7 天活动用量；该「年付各 7 天（含 Go/Plus）」口径已不在当前官网活动规则中。",
+    "renew": "现行年末促销（Year-End Sale）规则见「OpenDesign Go 年末促销」条目（opendesign-year-end-26）：Pro 月／年付 7／14 天、Max 月／年付 7／30 天、Ultra 按档更高；Go 与 Go Plus 不含不限量。",
+    "regular": "Go Plus 首年 $168 一次付，之后 $240／年。不是每月付 $14。",
+    "duration": "原口径为激活起滚动 7 天；现已被年末促销时长规则取代。",
+    "billing": "参见对应套餐",
+    "auto": "续费／取消以领取渠道为准",
+    "cancel": "在原购买渠道管理及取消，提前核对下一笔扣费时间。",
+    "platform": "官网网页；具体限制见资格。",
+    "steps": "打开官方入口核对当地报价和账号资格。",
+    "stack": "未公开，勿假定可叠加。",
+    "dateText": "2026-12-27 官网核实：原「年付 MAGI-2／GLM-5.4 各 7 天」规则已被 Year-End Sale 取代",
+    "note": "2026-12-27 读取 go.open-design.ai（HTTP 200）核实：当前 FAQ 明确「During the Year-End Sale, Go-Pro, Go-Max, and Go Ultra include time-limited unlimited access to 10 flagship models... (Go uses Coding Plan credits; Go-Plus calls flagship models at standard credit rates)」，权益表 Go 与 Go Plus 的 Magi-2、GLM-5.4 均标 Not included；Pro 年付为 14d unlimited、Max 年付为 30d unlimited。现行权益已由 opendesign-year-end-26 覆盖，本条归档为已结束并保留原 ID 与标记。（open-design.ai/help 文档当日 403。）",
+    "eligible": "原记录覆盖 Go／Plus／Pro／Max 年付；现行官网规则下 Go 与 Go Plus 不含旗舰模型不限量，仅 Pro／Max／Ultra 享对应时长不限量。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "cloudbase-ai-inspire-phase2-26",
+    "e": "events",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "腾讯云开发官方文档：小程序成长计划",
+        "https://docs.cloudbase.net/ai/ai-inspire-plan"
+      ],
+      [
+        "微信公众平台",
+        "https://mp.weixin.qq.com/"
+      ]
+    ],
+    "packs": [],
+    "regions": [
+      "CN"
+    ],
+    "conditions": [
+      "小程序账号",
+      "需报名"
+    ],
+    "claim": "https://mp.weixin.qq.com/",
+    "title": "微信云开发 · 小程序成长计划二期（10 亿 Token＋10 万张生图）",
+    "kind": "用量赠送",
+    "host": "腾讯云开发 CloudBase / 微信",
+    "first": "成功报名二期可获 AI 资源包：10 亿 Token＋10 万张图片生成额度。另按报名时环境情况：无云开发环境者免费获 6 个月个人版环境；开发阶段免费体验环境自动升级为 6 个月个人版；选非免费体验环境者改领 120 元云开发代金券（均另含 AI 资源包）。",
+    "renew": "非订阅续费折扣；6 个月资源包到期或用尽后按云开发套餐规则处理。官方说明：Token 耗尽平台不单独收费，需切到资源点套餐抵扣（配额制等非资源点套餐会直接调用失败）；生图额度不支持套餐抵扣。",
+    "duration": "AI 资源包自申请成功之日起 6 个月有效；个人版环境权益同为 6 个月。",
+    "steps": "小程序：微信公众平台 → 行业能力 → 小程序成长计划；小游戏：功能 → 游戏能力地图 → 研发能力 → AI 成长计划。报名并在页面按指引领取资源包。",
+    "dateText": "二期活动期 2026-07-01 至 2026-12-31（官方文档口径）",
+    "note": "2026-12-27 核对官方文档原文表格：二期 Token 额度 10 亿、图片生成额度 10 万张；当前文本模型列 hy4-flash、hy4、deepseek-v4.1-flash、deepseek-v4.1-flash-1017（hy3-preview／hy4-preview／hy3 标已下线），生图模型列 hy-image-v3.5-preview。关键限制：自 2026-12-24 起 AI 资源包仅限小程序基础库、小程序调用云函数／云托管、云开发控制台三类来源消耗，其他来源不再抵扣成长计划额度（改扣套餐额度或调用失败）。一期存量报名用户自动补发 9 亿 Token＋9 万张生图（环境已删除不补发）。",
+    "eligible": "需有微信小程序／小游戏账号并通过微信公众平台报名；每个小程序账号只能参与一次，报名后不支持切换腾讯云账号或云开发环境。",
+    "lastDay": "2026-12-31"
+  },
+  {
+    "excludeRegions": [],
+    "id": "scnet-newuser-tokens-dec26",
+    "e": "events",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "超算互联网官方活动页（新人礼02 规则）",
+        "https://www.scnet.cn/home/subject/double11/index.html"
+      ]
+    ],
+    "packs": [],
+    "regions": [
+      "CN"
+    ],
+    "conditions": [
+      "新用户",
+      "限量"
+    ],
+    "claim": "https://www.scnet.cn/home/subject/double11/index.html",
+    "title": "超算互联网 SCNet · 新用户领 1 亿 Tokens（客户端入口）",
+    "kind": "API 赠额",
+    "host": "超算互联网（SCNet）",
+    "first": "活动期新注册用户免费领取 1 亿 Tokens（100,000,000 Tokens）量包；首期默认发放 GLM-5.3-Flash 模型额度，实际发放模型可能根据供应调整为其他规格。",
+    "renew": "非订阅续费折扣。官方规则第 6 条：赠送 Tokens 优先使用，用完后将自动扣减现金余额；如不希望产生扣费，请在赠送 Tokens 用完前停止使用。",
+    "duration": "领取成功后实时到账，到账后有效期 30 天。",
+    "steps": "官方标注领取步骤：STEP 01 注册超算互联网账号 → STEP 02 下载并登录客户端 → STEP 03 在客户端「新人专享」入口领取 Tokens；可在「用量查询」查看额度。",
+    "dateText": "2026-11-06 00:00 至 2026-12-31 23:59（北京时间，官方规则）",
+    "note": "2026-12-27 读取官方活动页新人礼02 完整规则（7 条）核实（页面「活动已结束」弹窗默认 display:none，活动页当前展示至 12-31 与秒杀倒计时）。注意：1 亿 Tokens 官方路径写明需下载登录客户端在「新人专享」领取，且赠额用尽后自动扣现金余额。同站 MaaS 页（subject/maas）另列新客 1000 万 Token 尝鲜包（2026-08-13 至 2026-12-31），两项是否互斥或叠加未核实，勿假定可叠加；同页 0.1 元秒杀为付费商品未计入本条。",
+    "eligible": "仅限活动期间新注册用户，每个新账号限领 1 次，每日库存有限售完即止。官方按手机号、身份证号、支付账号、邮箱、设备 ID、IP 等多维信息综合判定同一自然人，关联多账号不视为新人。",
+    "starts": "2026-11-06T00:00:00+08:00",
+    "ends": "2026-12-31T23:59:59+08:00"
+  },
+  {
+    "excludeRegions": [],
+    "id": "entrim-newuser-10-credit",
+    "e": "events",
+    "checked": "2026-12-27",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "Entrim 官方定价页",
+        "https://entrim.ai/pricing"
+      ]
+    ],
+    "packs": [],
+    "regions": [
+      "UNKNOWN"
+    ],
+    "conditions": [
+      "新用户"
+    ],
+    "claim": "https://entrim.ai/pricing",
+    "title": "Entrim · 新用户 $10 API 免费额度",
+    "kind": "API 赠额",
+    "host": "Entrim",
+    "first": "新用户赠送 $10 API 免费额度（官方价格页原文：New users get $10 in free credits；顶部横幅 Test with $10 free credit），用于其 OpenAI 兼容 Serverless 推理 API。",
+    "renew": "非订阅续费折扣；赠额用完后按官方按量单价计费（价格页列 DeepSeek V4.1 Flash 1214 输入 $0.20／缓存 $0.005／输出 $0.60 每百万 tokens，GLM 5.3 输入 $0.50／输出 $2.00 等）。",
+    "duration": "官方公开价格页未标注赠额有效期，以注册后账户内额度说明为准。",
+    "dateText": "未公布活动截止日",
+    "note": "2026-12-27 复核 entrim.ai/pricing（HTTP 200）确认 $10 新客赠额原文与当前模型单价。未注册账号、未登录控制台，故绑卡门槛与赠额有效期如实注明未核实。",
+    "eligible": "Entrim 新注册用户。官方公开价格页未列地区、绑卡或预授权条件；第三方汇总提及绑卡验证与有效期限制，未在公开价格页核到原文，以注册流程和控制台提示为准。"
   }
 ];
