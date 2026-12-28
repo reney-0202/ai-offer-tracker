@@ -1,5 +1,52 @@
 window.REVIEW_LOG=[
   {
+    "date": "2026-12-28",
+    "area": "14 天内到期活动滚动复核、昨日误译更正与新公开活动补充",
+    "summary": "本日网络初始 TLS 握手失败，重试约 2 分钟恢复后完成核验。① 经官方页实读核实刷新 checked 至今日（22 条，均在 14 天内到期或近期活跃项）：ChatGPT Business Fast 按标准费率至 12-31、Gemini 3.6/3.8 Flash Standard 阶段价至 12-31、Claude 年末 2 倍用量与免费贴纸包、Kiro 年末赠 10,000 积分、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与 Ten Door 开门折扣（12-28 门 Open now、12-22–27 已 Closed）、Vercel 节日组合与 Fish Audio 网关限免、GitHub Copilot Adaptive 审查 30% off（补提示后设置不自动还原）、OpenAI Skydive 试用、LangSmith raven-1 与 Plus 新订阅限免、Lovable 原生 App 首提示词免费、Upstage Solar Mini 4.5 Hermes 免费与 API 折扣、Command Code crux-alpha:free、腾讯云开发成长计划二期、SCNet 1 亿 Tokens 新人礼、Slapjam #4 两项赠额、WorkBuddy 国际版每日签到（官方签到文档）。② 重要更正与规则更新：Solar Mini 4.5 API 折扣官方原文为 70% off（减免 70%、付原价 30%，约三折；此前误写为 7 折／减 30%，首发 90% off 亦为一折而非 9 折），已更正标题/首价/说明（id 不变）；Slapjam #4 FinalForge 领码已开放（原标未开始、误挂比赛交件截止 12-31），实为 1,000 码先到先得、兑换期 2026-12-29 02:00 UTC 至 2027-01-08 00:00 UTC，已改进行中并更新 ends 与领码链接。③ 新增 7 条官方已核验条目：ChatGPT for Teachers（美国 K-12 教职工 SheerID 认证免费至 2028 年 6 月，无具体日不设 lastDay）、Fish Audio 原厂 API s3-pro-free 免费端点（$0 余额可调，官方未写截止日；不采用第三方 01-01 截止口径）、ElevenLabs 初创计划（员工<25 人等条件，12 个月 3,300 万字符）、AssemblyAI 新用户免绑卡免费转写（185h+333h；区分初创计划 12 个月循环额度，未采用第三方「$50 永久」口径）、千问办公首购首月 ¥29.9/¥69.9（标准/高级版）与电商店铺认证免费首月会员、SCNet MaaS 新客 1,000 万 Tokens（至 12-31 23:59 北京时间，注明与 1 亿新人礼叠加关系未明且赠额用尽自动扣现金）。④ 未核成保留原 checked：Perplexity Education Pro（帮助中心与 /education 均 403，保留 11-26）、OpenDesign billing 帮助页与 Meshy promo-code/z-axis 页（均 403，保留原日期）、WorkBuddy DeepSeek 1214 限免（首页与官方文档未见该文案、X 原帖未读，保留 12-15）与 Hy4.1 限免（官方文档未列，保留「待核实」）；OpenKodo /christmas 为纯 JS 空壳未刷新（保留 12-27）；模真真线索中豆包教师、七牛 Conatus 官方页为 JS 空壳未新增。",
+    "links": [
+      [
+        "OpenAI ChatGPT for Teachers 官方页",
+        "https://chatgpt.com/plans/k12-teachers/"
+      ],
+      [
+        "Fish Audio S3 Pro 免费端点官方文档",
+        "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
+      ],
+      [
+        "ElevenLabs Startup Grants 官方页",
+        "https://elevenlabs.io/startup-grants"
+      ],
+      [
+        "AssemblyAI 官方定价页",
+        "https://www.assemblyai.com/pricing"
+      ],
+      [
+        "千问办公官方定价页",
+        "https://qwenwork.cn/pricing"
+      ],
+      [
+        "千问办公官方活动页",
+        "https://qwenwork.cn/activities"
+      ],
+      [
+        "超算互联网 MaaS 特惠专场",
+        "https://www.scnet.cn/home/subject/maas/index.html"
+      ],
+      [
+        "Upstage Solar Mini 4.5 官方博客（70% off 原文）",
+        "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+      ],
+      [
+        "Slapjam #4 FinalForge 官方领码页",
+        "https://slapjam.ai/finalforge/"
+      ],
+      [
+        "模真真公开数据仓（线索来源）",
+        "https://github.com/mozhenzhen/ai-pricing-and-free-quota"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-27",
     "area": "存量未核条目滚动复核与新公开活动补充（补充批次）",
     "summary": "在早间迁移复核基础上补核尚未覆盖的非结束条目与模真真公开线索（均回官方页核实）：① 经官方页核验刷新 checked 至今日：OpenDesign Go/Plus/Pro/Max 月付首月八折 4 条（go.open-design.ai 价格卡仍标 20% off 1st mo）、Claude Team 科研优惠（官方 PDF 补全 $0/$180 年付与 12 个月促销期、10,000 名额上限，因余量不可查保留「有效性待确认」）、Asari AI 赠额（官网首页与定价页已撤 $20／12-31 文案，改为表单申请项目赠额，控制台未登录核，标「有效性待确认」）；② 归档已结束（保留原 ID 与本地标记）：第三方索引「PayPal 免费一年」辨别条目（PayPal 官方公告原文 Offer valid through 12/31/2025，补 lastDay 2025-12-31）与 OpenDesign 旧「年付 MAGI-2／GLM-5.4 各 7 天」（官网已被 Year-End Sale 规则取代且 Go/Plus 不再含不限量，现行权益由 opendesign-year-end-26 承接）；③ 新增 3 条官方已核验公开活动：微信云开发小程序成长计划二期（10 亿 Token＋10 万张生图，至 12-31，注明 12-24 起来源治理限制）、超算互联网新用户 1 亿 Tokens（至 12-31 23:59 北京时间，需客户端领取且赠额用完自动扣现金余额）、Entrim 新客 $10 API 赠额（公开页未列有效期与绑卡细则，如实注明未核实）。④ 未核成保留原 checked：ForgeHacks（Devpost 403，原 ends 今日 12:00 EST 到期自动归历史）、Perplexity Education Pro（帮助中心 403）、Meshy 年付码与 Z-Axis（403）、WorkBuddy Flash 1214 限免（官网首页无文案且 X 原帖 403）、OpenDesign $0.50 新工作区赠额（billing 帮助页 403、go 页未见该文案）；豆包教师、七牛 Conatus、LightVela 等官方页为纯 JS 空壳未新增。",
