@@ -1,5 +1,44 @@
 window.REVIEW_LOG=[
   {
+    "date": "2026-12-29",
+    "area": "14 天内到期滚动复核、Google 海外学生优惠冲突更正与新公开活动补充",
+    "summary": "① 经官方页/官方接口实读刷新 checked 至今日（14 条）：Claude 年末 2 倍用量（至 2027-01-03 16:00 PT）与免费贴纸包、Kiro 年末赠 10,000 积分、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与 Ten Door 开门折扣、Copilot 自动 Adaptive 审查 30% off（补充无需 prompt 自动生效）、Google 美国学生 12 个月 AI Pro 免费（12-31 前兑换）、腾讯云 TokenHub 新人免费体验包（12-31 截止、额度 1 年有效）、Asari 项目赠额（官网仍只挂申请表单、未见 $20/12-31 文案，保留有效性待确认与原 lastDay）、OpenKodo 圣诞年付与钱包充赠（官网为 JS 空壳，改经官方页面 JS 包与官方公开接口 api.openkodo.ai/api/public/plans 实读确认 enabled 及 12-31 23:59:59 UTC 截止）、Slapjam #4 Nimble Fox $100 领码页。② 重要更正：Slapjam FinalForge 官方将兑换开始时间由 12-29 02:00 UTC 改为 09:00 UTC（FinalForge 上线时，本次核对时已开放），itch.io 页标 10,000 积分=$100，已同步更正；Sybil Ten Door 今日 12-29 门 Open now（12-22–28 已 Closed，今日起开齐余下 3 扇最多 7.5%）；美国以外学生 AI Plus 免费一年官方口径冲突——通用条款仍写 12-31 前兑换，但帮助中心仅列美国 12 个月 Pro 免费与非美付费组合，且原引用的加拿大官方页明确写旧学生优惠已于 2025-12-09 结束，故改标「来源冲突」「有效性待确认」并在原有排除地区基础上补排除加拿大（id 不变）。③ 新增 6 条公开活动（均回官方页核实）：Capy Free 每月 100 审查积分与 4 款免费模型（注明仅 Particle-1 全球免费、其余 3 款限美加英澳网页/桌面且无 ZDR）、Tinker Inkling-2-Mini 带 :free 后缀 ID 免费 64K LoRA 训练/采样（注明须预付账户正余额且存储 $0.10/GB/月另计费）、华硕指定笔记本赠 3 个月 Google AI Pro/Plus（Redeem by 2027-09-10，兑换即替换现有套餐）、ChatGPT Business 联想出厂预装电脑赠工作区额度（官方帮助页 20 小时前更新）、Slapjam #4 Quadcode AI 前 1,000 名 1,000 积分、Slapjam #4 Meshy 新客月付首月减 70%（至 2027-01-31）。④ 未核成保留原 checked：Perplexity Education Pro、OpenDesign billing 帮助页、Meshy promo-code 与 z-axis 页均仍 403（保留 11-26／11-14 等原日期）；WorkBuddy 国际版官网首页/定价为 JS 空壳，官方文档定价与模型配置页未列 DeepSeek V4.1 Flash 1214 限免至 12-31 或混元 Hy4.1 Flash 限免至 2027-01-31 文案，两者保留原 checked（12-15／12-27 待核实）。",
+    "links": [
+      [
+        "Google One 学生优惠帮助",
+        "https://support.google.com/googleone/answer/17422238?hl=en"
+      ],
+      [
+        "加拿大 Gemini 学生页（写旧优惠已结束）",
+        "https://gemini.google/ca/students/?hl=en-CA"
+      ],
+      [
+        "OpenKodo 官方公开套餐/活动接口",
+        "https://api.openkodo.ai/api/public/plans"
+      ],
+      [
+        "Slapjam #4 itch.io 官方比赛页",
+        "https://itch.io/jam/slapjam-ai-4"
+      ],
+      [
+        "Capy 官方免费档说明页",
+        "https://capy.ai/free"
+      ],
+      [
+        "Tinker 官方定价页",
+        "https://thinkingmachines.ai/tinker/pricing/"
+      ],
+      [
+        "ASUS 官方 Google AI 赠送活动页",
+        "https://www.asus.com/us/content/asus-googleai/"
+      ],
+      [
+        "OpenAI 官方联想电脑赠额帮助页",
+        "https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-28",
     "area": "14 天内到期活动滚动复核、昨日误译更正与新公开活动补充",
     "summary": "本日网络初始 TLS 握手失败，重试后于美东 09:37 恢复并完成核验。① 经官方页实读核实刷新 checked 至今日（22 条，均在 14 天内到期或近期活跃项）：ChatGPT Business Fast 按标准费率至 12-31、Gemini 3.6/3.8 Flash Standard 阶段价至 12-31、Claude 年末 2 倍用量与免费贴纸包、Kiro 年末赠 10,000 积分、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与 Ten Door 开门折扣（12-28 门 Open now、12-22–27 已 Closed）、Vercel 节日组合与 Fish Audio 网关限免、GitHub Copilot Adaptive 审查 30% off（补提示后设置不自动还原）、OpenAI Skydive 试用、LangSmith raven-1 与 Plus 新订阅限免、Lovable 原生 App 首提示词免费、Upstage Solar Mini 4.5 Hermes 免费与 API 折扣、Command Code crux-alpha:free、腾讯云开发成长计划二期、SCNet 1 亿 Tokens 新人礼、Slapjam #4 两项赠额、WorkBuddy 国际版每日签到（官方签到文档）。② 重要更正与规则更新：Solar Mini 4.5 API 折扣官方原文为 70% off（减免 70%、付原价 30%，约三折；此前误写为 7 折／减 30%，首发 90% off 亦为一折而非 9 折），已更正标题/首价/说明（id 不变）；Slapjam #4 FinalForge 领码已开放（原标未开始、误挂比赛交件截止 12-31），实为 1,000 码先到先得、兑换期 2026-12-29 02:00 UTC 至 2027-01-08 00:00 UTC，已改进行中并更新 ends 与领码链接。③ 新增 7 条官方已核验条目：ChatGPT for Teachers（美国 K-12 教职工 SheerID 认证免费至 2028 年 6 月，无具体日不设 lastDay）、Fish Audio 原厂 API s3-pro-free 免费端点（$0 余额可调，官方未写截止日；不采用第三方 01-01 截止口径）、ElevenLabs 初创计划（员工<25 人等条件，12 个月 3,300 万字符）、AssemblyAI 新用户免绑卡免费转写（185h+333h；区分初创计划 12 个月循环额度，未采用第三方「$50 永久」口径）、千问办公首购首月 ¥29.9/¥69.9（标准/高级版）与电商店铺认证免费首月会员、SCNet MaaS 新客 1,000 万 Tokens（至 12-31 23:59 北京时间，注明与 1 亿新人礼叠加关系未明且赠额用尽自动扣现金）。④ 未核成保留原 checked：Perplexity Education Pro（帮助中心与 /education 均 403，保留 11-26）、OpenDesign billing 帮助页与 Meshy promo-code/z-axis 页（均 403，保留原日期）、WorkBuddy DeepSeek 1214 限免（首页与官方文档未见该文案、X 原帖未读，保留 12-15）与 Hy4.1 限免（官方文档未列，保留「待核实」）；OpenKodo /christmas 为纯 JS 空壳未刷新（保留 12-27）；模真真线索中豆包教师、七牛 Conatus 官方页为 JS 空壳未新增。",
