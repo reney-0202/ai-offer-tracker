@@ -3,7 +3,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "gem-student-us-26",
     "e": "google",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -57,7 +57,7 @@ window.PUBLISHED_OFFERS = [
     "steps": "打开官方入口核对当地报价和账号资格。",
     "stack": "未公开，勿假定可叠加。",
     "dateText": "须于 2026-12-31 前兑换（官方未注明具体时刻与时区）。",
-    "note": "2026-12-30 复核官方帮助页与通用条款：帮助页明确列出「Get a 12-month Google AI Pro trial membership (US only)」12 个月免费试用；通用条款写 Offer expires and must be redeemed by December 31, 2026，领取后 12 个月免费、期满按当地标准月费自动续费。标为 Pro 的学生试用不等同付费 Pro：Antigravity 等额度较低，且不包含 YouTube Premium / YouTube Premium Lite（除非之后转为付费方案）；从 12 个月试用升级付费后不可再次参加该试用。（2026-12-30 重读官方帮助页与通用条款页均 HTTP 200，原文条款未变。）",
+    "note": "2026-12-31 复核官方帮助页与通用条款：帮助页明确列出「Get a 12-month Google AI Pro trial membership (US only)」12 个月免费试用；通用条款写 Offer expires and must be redeemed by December 31, 2026，领取后 12 个月免费、期满按当地标准月费自动续费。标为 Pro 的学生试用不等同付费 Pro：Antigravity 等额度较低，且不包含 YouTube Premium / YouTube Premium Lite（除非之后转为付费方案）；从 12 个月试用升级付费后不可再次参加该试用。（2026-12-31 重读官方帮助页与通用条款页均 HTTP 200，原文条款未变。）",
     "eligible": "18 岁或以上，在美国的合资格高校就读，以学校所在地确定权益；个人 Google 账户，SheerID 验证和有效支付方式。",
     "lastDay": "2026-12-31"
   },
@@ -73,7 +73,7 @@ window.PUBLISHED_OFFERS = [
     ],
     "id": "gem-student-global-26",
     "e": "google",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "来源冲突",
     "fixed": "有效性待确认",
     "links": [
@@ -119,7 +119,7 @@ window.PUBLISHED_OFFERS = [
     "steps": "打开官方入口核对当地报价和账号资格。",
     "stack": "未公开，勿假定可叠加。",
     "dateText": "通用条款写须于 2026-12-31 前兑换（未注时区）；但美国以外是否仍有 12 个月免费 Plus 官方页面说法不一。",
-    "note": "2026-12-30 重读三处官方来源（均 HTTP 200）仍存在同样冲突：① 通用条款页（one.google.com/offer/studentoffer8）仍写 12 个月免费、套餐按就读高校所在国家/地区决定、Offer expires and must be redeemed by December 31, 2026（排除香港、澳门、突尼斯）；② Google One 帮助中心（answer/17422238）「Explore Google One student offers」当前仍只列出「12 个月 Google AI Pro 免费试用（仅限美国）」与「Google AI Pro + YouTube Premium 学生付费折扣组合」，未单列美国以外 12 个月 AI Plus 免费一年（仅切换试用段落仍出现 student Google AI Plus trial 字样）；③ 加拿大官方学生页（gemini.google/ca/students）今日 FAQ 仍写「Our previous student offer ended on December 9, 2025 and is no longer available in your region」。故保留「来源冲突」「有效性待确认」与排除加拿大等原设置；其他地区须登录 one.google.com/ai-student 经 SheerID 认证后看实际报价，勿默认非美地区仍有免费一年。",
+    "note": "2026-12-31 重读三处官方来源（均 HTTP 200）仍存在同样冲突：① 通用条款页（one.google.com/offer/studentoffer8）仍写 12 个月免费、套餐按就读高校所在国家/地区决定、Offer expires and must be redeemed by December 31, 2026（排除香港、澳门、突尼斯）；② Google One 帮助中心（answer/17422238）「Explore Google One student offers」当前仍只列出「12 个月 Google AI Pro 免费试用（仅限美国）」与「Google AI Pro + YouTube Premium 学生付费折扣组合」，未单列美国以外 12 个月 AI Plus 免费一年（仅切换试用段落仍出现 student Google AI Plus trial 字样）；③ 加拿大官方学生页（gemini.google/ca/students）今日 FAQ 仍写「Our previous student offer ended on December 9, 2025 and is no longer available in your region」。故保留「来源冲突」「有效性待确认」与排除加拿大等原设置；其他地区须登录 one.google.com/ai-student 经 SheerID 认证后看实际报价，勿默认非美地区仍有免费一年。",
     "eligible": "18 岁或以上，在所列支持市场的合资格高校就读，以学校所在地确定权益；个人 Google 账户，SheerID 验证和有效支付方式。",
     "lastDay": "2026-12-31"
   },
@@ -832,7 +832,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "asari-deepseek-flash-credit-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "有效性待确认",
     "links": [
@@ -860,8 +860,8 @@ window.PUBLISHED_OFFERS = [
     "first": "官网首页与价格页当前已不再公开展示「$20 注册赠额」，顶部横幅改为「Share what you’re building for free credits!」项目申请入口；原 $20 是否仍向新注册发放须以登录控制台实际到账为准。",
     "renew": "非订阅续费折扣。当前公开定价页列 DeepSeek V4.1 Flash Ultrafast 输入 $0.35／缓存 $0.007／输出 $1.40 每百万 tokens，Flex 输入 $0.05／缓存 $0.0025／输出 $0.49（标 Early access discount pricing）。",
     "duration": "原条目记官网标至 12 月 31 日；截至 2026-12-29 公开页已撤下该赠额金额与截止日期文案。",
-    "dateText": "原标 2026-12-31；2026-12-30 官网公开页仍不见该截止日期与 $20 文案",
-    "note": "2026-12-30 复核 asari.ai/ 与 asari.ai/pricing（均 HTTP 200）：顶部横幅仍为「Share what you’re building for free credits!」项目赠额申请入口，页面全文无 $20 注册赠额或 12 月 31 日赠额截止字样；定价页列 DeepSeek V4.1 Flash 促销价（标 Promotional / Early access discount pricing）并在 FAQ 注明价格为促销减价、后续可能上调。platform.asari.ai 为登录后应用未能核实到账规则，故不武断判已结束，保留原 lastDay 并标有效性待确认。",
+    "dateText": "原标 2026-12-31；2026-12-31 官网公开页仍不见该截止日期与 $20 文案",
+    "note": "2026-12-31 复核 asari.ai/ 与 asari.ai/pricing（均 HTTP 200）：顶部横幅仍为「Share what you’re building for free credits!」项目赠额申请入口，页面全文无 $20 注册赠额或 12 月 31 日赠额截止字样；定价页列 DeepSeek V4.1 Flash 促销价（标 Promotional / Early access discount pricing）并在 FAQ 注明价格为促销减价、后续可能上调。platform.asari.ai 为登录后应用未能核实到账规则，故不武断判已结束，保留原 lastDay 并标有效性待确认。",
     "eligible": "名额有限；未公布余量、领取顺序、地区、新老账号、IP 或绑卡条件。打开控制台不代表已到账。",
     "lastDay": "2026-12-31"
   },
@@ -900,7 +900,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "tencent-tokenhub-hy3d-trial-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -926,7 +926,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "本期截至 12 月 31 日，未公布具体时刻或美东截止；自领取起 1 年。",
     "eligible": "中国大陆站；按主账号生效，每账号每模型一次，具体入口和资格以控制台为准。未公布库存和专门 IP 限制。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 复核官方文档（最近更新时间 2026-12-24 21:08:01）：原文「本期活动时间截至 2026 年 12 月 31 日，后续安排将根据运营情况延续或调整」；语言模型与多模态理解模型各送 100 万 Tokens（有效期 1 年），Hy3D 各模型 100–500 积分（有效期 1 年）。免费额度在主账号维度按规则共享、每账号每模型限领一次、不可转让叠加；额度用尽后未开启后付费则服务自动停止。"
+    "note": "2026-12-31 复核官方文档（最近更新时间 2026-12-24 21:08:01）：原文「本期活动时间截至 2026 年 12 月 31 日，后续安排将根据运营情况延续或调整」；语言模型与多模态理解模型各送 100 万 Tokens（有效期 1 年），Hy3D 各模型 100–500 积分（有效期 1 年）。免费额度在主账号维度按规则共享、每账号每模型限领一次、不可转让叠加；额度用尽后未开启后付费则服务自动停止。"
   },
   {
     "excludeRegions": [],
@@ -960,7 +960,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "slapjam-4-nimblefox-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -986,7 +986,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "非订阅续费折扣。",
     "duration": "比赛与交件窗口为 2026-12-29 15:00 UTC 至 12-31 15:00 UTC（美东 12-29 10:00 至 12-31 10:00 EST）；领码先到先得。",
     "dateText": "领码页已开放（2026-12-29 核，赠完即止）；交件截止 2026-12-31 15:00 UTC（美东 10:00 EST）。",
-    "note": "2026-12-30 实读主办方领码页与 itch.io 比赛页：领码页登录 itch.io 表单正常展示（$100 in Nimble Fox credits, while supplies last, one code per person），每个 itch.io 账号/每人限领一次，新建 itch.io 账号需满 24 小时方可领取（新注册同步约 10 分钟）。卡片 ends 取比赛交件截止时刻（2026-12-31 15:00 UTC，美东 10:00 EST），不是领码截止；若码提前领完则先到先得结束。领码后须在比赛页提交竖屏触控 HTML5 作品。（2026-12-30 复核：领码页表单仍开放、itch.io 页仍标 while codes last，交件截止仍为 2026-12-31 15:00 UTC。）",
+    "note": "2026-12-31 09:30 EST（14:30 UTC）实读主办方领码页与 itch.io 比赛页（均 HTTP 200）：领码页仍展示登录 itch.io 领码入口（$100 in Nimble Fox credits, while supplies last, one code per person），每人限领一次，新注册 itch.io 账号需满 24 小时。卡片 ends 为比赛交件截止（2026-12-31 15:00 UTC，美东 10:00 EST），非领码截止；若码提前领完则先到先得结束。复核时距交件截止约 30 分钟，领码页仍展示且交件截止未延期。",
     "eligible": "免费线上参加；用 itch.io 用户名和邮箱领码。作品须为活动期间制作的竖屏、触控 HTML5 游戏。未公告地区、IP 或先到先得规则。",
     "ends": "2026-12-31T15:00:00Z"
   },
@@ -1386,7 +1386,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "solar45-nous-portal-2026",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -1410,7 +1410,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "至 2027-01-06（UTC）；未公布具体时刻。",
     "eligible": "Nous Portal 帐号和 Hermes Agent；未公示新老用户、IP 或库存限制。",
     "lastDay": "2027-01-06",
-    "note": "2026-12-30 复核 Upstage 官方博客（HTTP 200，12-16 更新段）：Solar Mini 4.5 在 Hermes Agent（经 Nous Portal 登录，模型 ID upstage/solar-mini-4-5:free）继续免费至 January 6（UTC），无需 Upstage API key；同期 Upstage Console 与 OpenRouter API 为减免 70%（三折）而非免费。官方未单列 1-06 的具体时刻。"
+    "note": "2026-12-31 复核 Upstage 官方博客（HTTP 200，12-16 更新段）：Solar Mini 4.5 在 Hermes Agent（经 Nous Portal 登录，模型 ID upstage/solar-mini-4-5:free）继续免费至 January 6（UTC），无需 Upstage API key；同期 Upstage Console 与 OpenRouter API 为减免 70%（三折）而非免费。官方未单列 1-06 的具体时刻。"
   },
   {
     "excludeRegions": [],
@@ -1508,7 +1508,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "workbuddy-flash-1214-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -1540,7 +1540,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "12 月 31 日（时区未公布）",
     "eligible": "需登录国际版；未公布地区、IP、新老用户或数量限制。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 经 X 官方 oEmbed 接口（publish.twitter.com/oembed，返回 provider_name 为 \"X\"，HTTP 200）读取 @WorkBuddy_AI 原帖（发布于 December 14, 2026）原文：「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December!」。即免费至 2026 年 12 月底（lastDay 2026-12-31），原帖未写具体截止时刻与时区；限 WorkBuddy 国际版客户端内该模型。X 网页直连与 syndication 接口对 curl 返回 403/需 JS，oEmbed 为 X 官方嵌入接口返回的作者原文。WorkBuddy 官网公开文档（定价/积分/更新日志）未单列此限免文案，以客户端内实际免费标识为准。"
+    "note": "2026-12-31 经 X 官方 oEmbed 接口（publish.twitter.com/oembed，返回 provider_name 为 \"X\"，HTTP 200）读取 @WorkBuddy_AI 原帖（发布于 December 14, 2026）原文：「DeepSeek-V4.1-Flash-1214 is now live on WorkBuddy, and FREE through the end of December!」。即免费至 2026 年 12 月底（lastDay 2026-12-31），原帖未写具体截止时刻与时区；限 WorkBuddy 国际版客户端内该模型。X 网页直连与 syndication 接口对 curl 返回 403/需 JS，oEmbed 为 X 官方嵌入接口返回的作者原文。WorkBuddy 官网公开文档（定价/积分/更新日志）未单列此限免文案，以客户端内实际免费标识为准。"
   },
   {
     "excludeRegions": [],
@@ -1896,7 +1896,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "vercel-fish-audio-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -1920,7 +1920,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "12 月 31 日（时区未公布）",
     "eligible": "通过 Vercel AI Gateway 使用；公告未列库存、先到先得、新老账户和特定 IP 限制。个人账户是否可调用未测试。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 复核 Vercel 官方 changelog（HTTP 200）：fish-audio/s3-pro 与 transcribe-2-pro 两款模型作为上线活动（launch offer）在 AI Gateway 免费至 December 31, 2026（未注具体时刻与时区）；官方同时说明较慢的 fish-audio/s3-pro-free 免费端点（无延迟/在线率保障，适合批处理）独立于本活动。"
+    "note": "2026-12-31 复核 Vercel 官方 changelog（HTTP 200）：fish-audio/s3-pro 与 transcribe-2-pro 两款模型作为上线活动（launch offer）在 AI Gateway 免费至 December 31, 2026（未注具体时刻与时区）；官方同时说明较慢的 fish-audio/s3-pro-free 免费端点（无延迟/在线率保障，适合批处理）独立于本活动。"
   },
   {
     "excludeRegions": [],
@@ -1961,13 +1961,17 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "google-vids-25-dec26",
     "e": "google",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
       [
         "官方活动及规则",
         "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+      ],
+      [
+        "Google Vids 官方生成限额帮助",
+        "https://support.google.com/docs/answer/15609411?hl=en"
       ]
     ],
     "packs": [],
@@ -1976,15 +1980,16 @@ window.PUBLISHED_OFFERS = [
     ],
     "conditions": [],
     "claim": "https://vids.new",
-    "title": "Google Vids · 每月最多免费生成 25 段短片",
+    "title": "Google Vids · 免费生成最多 25 段 AI 视频（至 1 月 31 日）",
     "kind": "用量赠送",
     "host": "Google",
-    "first": "在 Google Vids 每月最多免费生成 25 段 AI 短片，以界面可用量为准。",
+    "first": "Google 官方博客原文：Through January 31, 2027，个人 Google 或 Google Workspace 账号可在 Google Vids 免费生成最多 25 段 AI 视频（官方对比原每月 4 段）。是否按月重置官方博文未单独写死，见 note。",
     "renew": "活动后按产品当时规则；不视作续费折扣或可提现余额。",
     "duration": "至 2027-01-31，时刻和时区未公布。",
     "dateText": "至 2027-01-31，时刻和时区未公布。",
     "eligible": "个人 Google 账号和 Workspace 可用；无单独兑换步骤。不等于 Gemini、Flow 额度或 API 余额。",
-    "lastDay": "2027-01-31"
+    "lastDay": "2027-01-31",
+    "note": "2026-12-31 复核 Google 官方博客（HTTP 200）与官方帮助页（HTTP 200）：博客标题 Generate up to 25 free AI videos in Google Vids，正文写「Through January 31, 2027, anyone with a personal Google or Google Workspace account can generate up to 25 AI videos in Google Vids at no cost.¹ Up from four video generations per month」，结尾写 Head to vids.new and start creating before January 31；脚注 1 写「Available through January 31, 2027 for all personal Google accounts and Google Workspace accounts」。原文 25 AI videos 后紧跟「Up from four video generations per month」，但未对 25 单独写 per month；官方限额帮助（answer/15609411）常规表中 Personal Google Account 的 AI video clips 列为 60 seconds/month（按月于每月 1 日 12 AM PT 重置）。为避免把 25 绝对写成每月或活动期一次性总额，标题与首项改为贴近官方原文的表述，实际可用额度与重置周期以 vids.new 界面显示为准。官方写至 2027-01-31（未注具体时刻与时区），使用 Omni 2.1 Flash 与 Lyria 3.5 模型；不等于 Gemini/Flow 额度或 API 余额。"
   },
   {
     "excludeRegions": [],
@@ -2019,7 +2024,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "copilot-review-adaptive-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -2043,7 +2048,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "2026-12-31 23:59:59 PST（美东 2027-01-01 02:59:59 EST）结束。",
     "eligible": "GitHub.com／GHE.com 符合计费资格的账户；不含手动、固定档或 GHES。活动后自动审查不会关闭。",
     "ends": "2026-12-31T23:59:59-08:00",
-    "note": "2026-12-30 复核 GitHub 官方促销条款页（HTTP 200）：活动窗口 12:00 a.m. December 15, 2026 through 11:59:59 p.m. December 31, 2026, Pacific Time（即 2026-12-31 23:59:59 PST = 美东 2027-01-01 02:59:59 EST）。符合条件的自动 Adaptive 代码审查 AI credits / premium requests 记录量减少 30%（减免 30%，按折后 70% 计费）。官方明确折扣自动生效、无需注册或使用活动 prompt，活动开始前已开启的自动 Adaptive 审查设置同样享受；手动请求的审查不参与折扣。官方提示：若通过 prompt 或手动调整开启自动审查/Adaptive 设置，12-31 后不会自动还原，之后启动的审查按常规费率计费（GitHub 称会发送提醒），需自行到设置调整；审查计费以 GitHub 启动审查的时刻为准。"
+    "note": "2026-12-31 复核 GitHub 官方促销条款页（HTTP 200）：活动窗口 12:00 a.m. December 15, 2026 through 11:59:59 p.m. December 31, 2026, Pacific Time（即 2026-12-31 23:59:59 PST = 美东 2027-01-01 02:59:59 EST）。符合条件的自动 Adaptive 代码审查 AI credits / premium requests 记录量减少 30%（减免 30%，按折后 70% 计费）。官方明确折扣自动生效、无需注册或使用活动 prompt，活动开始前已开启的自动 Adaptive 审查设置同样享受；手动请求的审查不参与折扣。官方提示：若通过 prompt 或手动调整开启自动审查/Adaptive 设置，12-31 后不会自动还原，之后启动的审查按常规费率计费（GitHub 称会发送提醒），需自行到设置调整；审查计费以 GitHub 启动审查的时刻为准。"
   },
   {
     "excludeRegions": [],
@@ -2225,7 +2230,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "chatgpt-skydive-holiday-dec26",
     "e": "chatgpt",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -2253,7 +2258,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "2027-01-02 13:00 EST（10:00 PST）。",
     "eligible": "面向合资格的 Plus（欧洲经济区、英国、瑞士除外）及受支持地区的 Business Standard；自动分批开放，不用领。Pro／Business Premium 的常规用量另走与 Work、Codex 共享的池。",
     "ends": "2027-01-02T10:00:00-08:00",
-    "note": "2026-12-30 复核 OpenAI 官方帮助页（HTTP 200）：符合条件的用户每周可免费试用 Skydive 最多 1 小时（Default speed），至 January 2, 2027 at 10 a.m. PT 对所有人统一结束（ends 2027-01-02T10:00:00-08:00，美东 2027-01-02 13:00 EST）。从首次使用起算第一周、每 7 天重置免费小时；若在结束前不足 7 天才首次使用，不会获得第二次免费小时。Plus（欧洲经济区、英国、瑞士以外）及 Business Standard 席位（Business 可用地区）自动分批开放，无需注册或付费；不升级则到期后回到原套餐并失去 Skydive 权限（即使仍有剩余分钟）。"
+    "note": "2026-12-31 复核 OpenAI 官方帮助页（HTTP 200）：符合条件的用户每周可免费试用 Skydive 最多 1 小时（Default speed），至 January 2, 2027 at 10 a.m. PT 对所有人统一结束（ends 2027-01-02T10:00:00-08:00，美东 2027-01-02 13:00 EST）。从首次使用起算第一周、每 7 天重置免费小时；若在结束前不足 7 天才首次使用，不会获得第二次免费小时。Plus（欧洲经济区、英国、瑞士以外）及 Business Standard 席位（Business 可用地区）自动分批开放，无需注册或付费；不升级则到期后回到原套餐并失去 Skydive 权限（即使仍有剩余分钟）。"
   },
   {
     "excludeRegions": [],
@@ -2363,7 +2368,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "lovable-native-first-prompt-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -2387,13 +2392,13 @@ window.PUBLISHED_OFFERS = [
     "dateText": "至 12/31；公开博文未注明时区或时刻。",
     "eligible": "按官网每个 workspace 一次，不含 Goal Mode；后续构建、后端及 AI 按正常规则。公开页未列名额、地区或 IP。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 复核 Lovable 官方博客（HTTP 200）：原文「Until December 31, the first prompt that starts a mobile app is free, up to 20 credits (one per workspace, not in Goal Mode).」即启动移动 App 的首条提示词免费（上限 20 credits，每工作区一次，Goal Mode 不参与）；另每个工作区每周有 10 credits 云设备预览免费额度（约 2 小时），预览超量及后端/AI 功能按常规扣 credits。官方未注 12-31 截止时区。"
+    "note": "2026-12-31 复核 Lovable 官方博客（HTTP 200）：原文「Until December 31, the first prompt that starts a mobile app is free, up to 20 credits (one per workspace, not in Goal Mode).」即启动移动 App 的首条提示词免费（上限 20 credits，每工作区一次，Goal Mode 不参与）；另每个工作区每周有 10 credits 云设备预览免费额度（约 2 小时），预览超量及后端/AI 功能按常规扣 credits。官方未注 12-31 截止时区。"
   },
   {
     "excludeRegions": [],
     "id": "langsmith-raven1-eval-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -2417,13 +2422,13 @@ window.PUBLISHED_OFFERS = [
     "dateText": "至 12/31；未公布时区或时刻。",
     "eligible": "给项目添加 evaluator 后选 raven-1；未公布限量、新用户或特定 IP 要求。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 复核 LangChain 官方博客（HTTP 200）：「Try it today」段明确写 raven-1 is built into LangSmith Online Evaluators and is free until December 31, 2026（未注具体时刻与时区），Attach 评估器到项目后选择 raven-1 即可使用。官方博客另提 raven-1 也可在 OpenRouter 通过 System One API 调用（本条目按 LangSmith Online Evaluators 范围核验）。"
+    "note": "2026-12-31 复核 LangChain 官方博客（HTTP 200）：「Try it today」段明确写 raven-1 is built into LangSmith Online Evaluators and is free until December 31, 2026（未注具体时刻与时区），Attach 评估器到项目后选择 raven-1 即可使用。官方博客另提 raven-1 也可在 OpenRouter 通过 System One API 调用（本条目按 LangSmith Online Evaluators 范围核验）。"
   },
   {
     "excludeRegions": [],
     "id": "langsmith-plus-new-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -2451,7 +2456,7 @@ window.PUBLISHED_OFFERS = [
     "dateText": "至 12/31；未公布时区或时刻。",
     "eligible": "仅新订阅者；未公布名额、地区和 IP 规则，付费切换以结账页面为准。",
     "lastDay": "2026-12-31",
-    "note": "2026-12-30 复核 LangChain 官方博客（HTTP 200）：正文写「free access to LangSmith Plus for all new subscribers through the end of the year」及「Through the end of 2026, we’re offering free access to LangSmith Plus for all new subscribers」，页面横幅写「New users can build for free through 12/31」。限新订阅者/新用户免费使用 LangSmith Plus 至 2026 年底（lastDay 2026-12-31），未注具体时刻与时区。"
+    "note": "2026-12-31 复核 LangChain 官方博客（HTTP 200）：正文写「free access to LangSmith Plus for all new subscribers through the end of the year」及「Through the end of 2026, we’re offering free access to LangSmith Plus for all new subscribers」，页面横幅写「New users can build for free through 12/31」。限新订阅者/新用户免费使用 LangSmith Plus 至 2026 年底（lastDay 2026-12-31），未注具体时刻与时区。"
   },
   {
     "excludeRegions": [],
@@ -2670,7 +2675,7 @@ window.PUBLISHED_OFFERS = [
       "现有付费",
       "企业资格"
     ],
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "host": "OpenAI",
@@ -2688,7 +2693,7 @@ window.PUBLISHED_OFFERS = [
     "ends": null,
     "lastDay": "2026-12-31",
     "dateText": "2026-12-31；官方未列具体截止时刻或时区。",
-    "note": "2026-12-30 复核 OpenAI 官方帮助页（HTTP 200）：原文「Through December 31, 2026, Fast mode at the Standard speed usage rate for Business Standard and Premium seats. Usual Fast rates apply afterward.」，未列具体截止时刻与时区。同页另注：2026-11-23 至 12-07 创建的 Business Standard/Premium 工作区双倍每周包含用量（ChatGPT 与 Codex 共享）也持续至 2026-12-31（该 2 倍周用量领取窗口已于 12-07 结束，Standard 的 5 小时限额仍适用，非本条费率优惠内容）。本条是速度档费率优惠，不是加倍周额度、API 余额或 Pro Chat 权益；Business 不支持 Ultrafast。",
+    "note": "2026-12-31 复核 OpenAI 官方帮助页（HTTP 200）：原文「Through December 31, 2026, Fast mode at the Standard speed usage rate for Business Standard and Premium seats. Usual Fast rates apply afterward.」，未列具体截止时刻与时区。同页另注：2026-11-23 至 12-07 创建的 Business Standard/Premium 工作区双倍每周包含用量（ChatGPT 与 Codex 共享）也持续至 2026-12-31（该 2 倍周用量领取窗口已于 12-07 结束，Standard 的 5 小时限额仍适用，非本条费率优惠内容）。本条是速度档费率优惠，不是加倍周额度、API 余额或 Pro Chat 权益；Business 不支持 Ultrafast。",
     "links": [
       [
         "OpenAI Business 模型与限额",
@@ -2714,7 +2719,7 @@ window.PUBLISHED_OFFERS = [
     "conditions": [
       "开发者账号"
     ],
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "host": "Google",
@@ -2732,7 +2737,7 @@ window.PUBLISHED_OFFERS = [
     "ends": null,
     "lastDay": "2026-12-31",
     "dateText": "2027-01-01 起切换（官方未给时区）",
-    "note": "2026-12-30 复核 Google 官方定价页（HTTP 200）：Gemini 3.8 Flash 与 3.6 Flash 的 Standard 档输入 $0.75、缓存读取 $0.075、输出（含思考）$3.75、显式缓存存储 $0.50／百万 token 小时阶段价均至 2026-12-31，2027-01-01 起分别切换为 $1.50／$0.15／$7.50 与存储 $1.00；官方未注明切换时区。",
+    "note": "2026-12-31 复核 Google 官方定价页（HTTP 200）：Gemini 3.8 Flash 与 3.6 Flash 的 Standard 档输入 $0.75、缓存读取 $0.075、输出（含思考）$3.75、显式缓存存储 $0.50／百万 token 小时阶段价均至 2026-12-31，2027-01-01 起分别切换为 $1.50／$0.15／$7.50 与存储 $1.00；官方未注明切换时区。",
     "links": [
       [
         "Google Gemini API 官方定价（3.8 Flash）",
@@ -3220,7 +3225,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "claude-holiday-2x-usage-dec26",
     "e": "claude",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3241,7 +3246,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "活动后恢复通常计量；不改变套餐价格",
     "duration": "12/21 11:00 PT 至 2027-01-03 16:00 PT",
     "dateText": "2027-01-03 16:00 PT（美东 19:00）结束；一次性限额重置已于 12-24 23:59 PT 过期。",
-    "note": "2026-12-30 复核 Claude 官方帮助文章（HTTP 200）：2026-12-21 11:00 PT 至 2027-01-03 16:00 PT（美东 19:00 EST）期间，Pro/Max/Ultra/Team/按席位 Enterprise 用量按半折计入 5 小时与每周限额（即 2 倍用量，自动生效）。个人账户须 12-21 10:00 PT 前创建（活动期内再订阅也可享），Team/Enterprise 组织须该时点前创建；免费版、按量 Enterprise、HIPAA、政府/公立学校/大学 Enterprise 不含。一次性限额重置仅限 12-21 10:00 PT 前开始订阅/加席者且须在 2026-12-24 23:59 PT 前使用，现已失效。不含 API、用量点数及 Bedrock/AWS/Google Cloud/Microsoft Foundry 云托管；Pro 的 Fable 仍走用量点数不计入（Max/Ultra/Team Premium 席位的 Fable 减半计入）。合资格 Max（订阅满 31 天、网页付费且非欧盟/英国/瑞士/挪威/冰岛/列支敦士登/韩国/巴西/以色列/印度/印尼账单）另赠 1 张、Ultra 另赠 2 张好友体验券（7 天 Pro，好友后续付费推荐人得 $10 用量额度、1 年有效）。",
+    "note": "2026-12-31 复核 Claude 官方帮助文章（HTTP 200）：2026-12-21 11:00 PT 至 2027-01-03 16:00 PT（美东 19:00 EST）期间，Pro/Max/Ultra/Team/按席位 Enterprise 用量按半折计入 5 小时与每周限额（即 2 倍用量，自动生效）。个人账户须 12-21 10:00 PT 前创建（活动期内再订阅也可享），Team/Enterprise 组织须该时点前创建；免费版、按量 Enterprise、HIPAA、政府/公立学校/大学 Enterprise 不含。一次性限额重置仅限 12-21 10:00 PT 前开始订阅/加席者且须在 2026-12-24 23:59 PT 前使用，现已失效。不含 API、用量点数及 Bedrock/AWS/Google Cloud/Microsoft Foundry 云托管；Pro 的 Fable 仍走用量点数不计入（Max/Ultra/Team Premium 席位的 Fable 减半计入）。合资格 Max（订阅满 31 天、网页付费且非欧盟/英国/瑞士/挪威/冰岛/列支敦士登/韩国/巴西/以色列/印度/印尼账单）另赠 1 张、Ultra 另赠 2 张好友体验券（7 天 Pro，好友后续付费推荐人得 $10 用量额度、1 年有效）。",
     "eligible": "Pro、Max、Ultra、Team 与按席位 Enterprise 付费订阅：个人账户须于 2026-12-21 10:00 PT 前创建（活动期内新订阅也可享）；Team/Enterprise 组织须于该时点前创建。App Store/Google Play 订阅包含；免费版、按量计费 Enterprise、HIPAA 版、政府/公立学校 Enterprise 不含。",
     "steps": "满足账号创建时间条件的合资格付费订阅自动生效，无需领取；在 Settings → Usage 查看用量条消耗速度。",
     "auto": "",
@@ -3252,7 +3257,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "claude-code-holiday-stickers-dec26",
     "e": "claude",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3273,7 +3278,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "非订阅产品；不产生续费",
     "duration": "限量供应，每人一份，18 岁以上",
     "dateText": "2027-01-03 前下单（官方写 Order by January 3, 2027，未列具体时刻与时区）；先到先得。",
-    "note": "2026-12-30 复核 Claude 官方帮助文章（HTTP 200）：Claude Code 的节日信件（holiday letter）为 Pro、Max、Ultra 或 Team 用户提供免费贴纸包（含试用与新订阅者）；下单与配送由独立公司 Brilliant 负责，在其网站按其条款填写收货地址，官方写「Order by January 3, 2027」（lastDay 2027-01-03，未列具体时刻与时区；先到先得，运费/进口税以 Brilliant 下单页为准）。下单外链随 Claude Code 节日信件提供，公开帮助文章本身未直接列出下单网址。",
+    "note": "2026-12-31 复核 Claude 官方帮助文章（HTTP 200）：Claude Code 的节日信件（holiday letter）为 Pro、Max、Ultra 或 Team 用户提供免费贴纸包（含试用与新订阅者）；下单与配送由独立公司 Brilliant 负责，在其网站按其条款填写收货地址，官方写「Order by January 3, 2027」（lastDay 2027-01-03，未列具体时刻与时区；先到先得，运费/进口税以 Brilliant 下单页为准）。下单外链随 Claude Code 节日信件提供，公开帮助文章本身未直接列出下单网址。",
     "eligible": "Claude Pro、Max、Ultra 或 Team 用户（含试用与新订阅者）。仅配送到 Brilliant 支持的地区，受当地法规限制。",
     "steps": "在 Claude Code 中查看节日信件入口，按信件里的 Brilliant 链接进入下单页填写地址并提交。",
     "auto": "",
@@ -3294,7 +3299,7 @@ window.PUBLISHED_OFFERS = [
     ],
     "id": "kiro-holiday-10k-credits-dec26",
     "e": "kiro",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3315,7 +3320,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "不改变套餐价格（Pro 月付 $20 起）；赠分非自动续费权益",
     "duration": "每笔赠分有效至 2027-01-31 23:59:59 UTC",
     "dateText": "订阅窗口至 2026-12-31 23:59:59 UTC（美东 18:59:59）。",
-    "note": "2026-12-30 复核 Kiro 官方 holiday-terms（HTTP 200）：订阅窗口 2026-12-21 00:00:00 UTC 至 2026-12-31 23:59:59 UTC（美东 12-31 18:59:59 EST），Kiro Free 新老用户升级付费个人档赠 10,000 积分，升级后 3 个工作日内发放；赠分有效至 2027-01-31 23:59:59 UTC（不是部分第三方换算的其他日期）。每个客户/账号限 1 次，不可转让或转售；须 AWS 账户信息完整准确。排除地区完整名单已列入 eligible（excludeRegions 仅写入 CATALOG 中存在的精确国家代码，其余国家见文字名单）。",
+    "note": "2026-12-31 复核 Kiro 官方 holiday-terms（HTTP 200）：订阅窗口 2026-12-21 00:00:00 UTC 至 2026-12-31 23:59:59 UTC（美东 12-31 18:59:59 EST），Kiro Free 新老用户升级付费个人档赠 10,000 积分，升级后 3 个工作日内发放；赠分有效至 2027-01-31 23:59:59 UTC（不是部分第三方换算的其他日期）。每个客户/账号限 1 次，不可转让或转售；须 AWS 账户信息完整准确。排除地区完整名单已列入 eligible（excludeRegions 仅写入 CATALOG 中存在的精确国家代码，其余国家见文字名单）。",
     "eligible": "年满 18 岁、使用社交账号或 Builder ID 登录的个人 Kiro 用户（Kiro Free 新/老用户在活动窗口内订阅付费个人档）；排除组织、企业、初创账号。官方排除居住于以下国家/地区的个人：阿根廷、澳大利亚、巴西、中国、法国、德国、香港、印度尼西亚、意大利、马来西亚、墨西哥、波兰、菲律宾、西班牙、泰国、越南、新加坡、俄罗斯、古巴、伊朗、朝鲜、白俄罗斯、克里米亚地区、所谓顿涅茨克人民共和国（DNR）及卢甘斯克人民共和国（LNR）地区、阿拉伯联合酋长国。",
     "steps": "在活动窗口内用合资格个人账号登录 Kiro 并订阅付费个人档，3 个工作日内查收到账积分。",
     "auto": "",
@@ -3326,7 +3331,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "sybil-open-models-free-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3347,7 +3352,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "2027-01-01 09:00 PT 起按套餐或积分付费，官方明确无免费档",
     "duration": "至 2027-01-01 09:00 PST",
     "dateText": "2027-01-01 09:00 PST（美东 12:00 PM / 16:00 UTC）。",
-    "note": "2026-12-30 复核官方定价页（HTTP 200）原文未变：Usage is free until January 1, 2027 at 9:00 AM Pacific Time（页面同时提示 From then, a plan or credits pay for usage; there is no free plan，到期后无免费档）。9:00 AM 太平洋时间（1 月为 PST，UTC-8）即美东中午 12:00 EST（16:00 UTC），请按时区换算，不要当作美东上午。",
+    "note": "2026-12-31 复核官方定价页（HTTP 200）原文未变：Usage is free until January 1, 2027 at 9:00 AM Pacific Time（页面同时提示 From then, a plan or credits pay for usage; there is no free plan，到期后无免费档）。9:00 AM 太平洋时间（1 月为 PST，UTC-8）即美东中午 12:00 EST（16:00 UTC），请按时区换算，不要当作美东上午。",
     "eligible": "开放模型所有档位用户可用；到期后必须购买 Starter/Pro/Max 或积分，没有免费层。",
     "steps": "",
     "auto": "",
@@ -3358,7 +3363,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "sybil-tendoor-max-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3379,7 +3384,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "前 3 个月后恢复 $200/月常规价",
     "duration": "折扣作用于前 3 个月月付",
     "dateText": "开门期 12/22–12/31，每扇门 12:00 AM PT 开、当日结束关；折扣兑换官方写 redeem by Jan 31（未标年份）。",
-    "note": "2026-12-30 复核官方定价页 Ten Door Calendar（服务端渲染 HTML，HTTP 200）：12-22 至 12-29 的门均显示 Closed（已关闭，不能补开），12-30 的门显示 Open now（今日开放中），12-31 显示 Soon。每扇门 12:00 AM Pacific 开、当日结束关，每扇加 2.5% 折扣。因此今天（12-30）才开始参与的用户，开齐 12-30 与 12-31 剩余两扇门最多累计 5% 折扣（九五折），已无法拿到 12-22–29 的门（昨日口径的「今日起开齐三扇 7.5%」今日已不再适用）；25%（七五折）总上限需 12-22 起每天开齐。限首次订阅月付 Max（$200/月）前三个月，每客户一次，不适用年付、不与年付发布优惠叠加；折扣兑换官方写 redeem by Jan 31（未标年份与时区）。",
+    "note": "2026-12-31 复核官方定价页 Ten Door Calendar（HTTP 200）：12-22 至 12-30 的门全部显示 Closed（已关闭不可补开），12-31 的门显示 Open now（今日开放中）。每扇门 12:00 AM PT 开、当日结束关，每扇加 2.5% 折扣。口径更新：昨日「开齐 12-30 与 12-31 两扇最多 5%」已不再适用——今天（12-31）才开始参与的用户只剩今日一扇可开，最多累计 2.5% 折扣；25%（七五折）总上限仅限 12-22 起每天开齐的用户。限首次订阅月付 Max（$200/月）前三个月，每客户一次，不适用年付、不与年付发布优惠叠加；折扣兑换官方写 redeem by Jan 31（未标年份与时区）。",
     "eligible": "仅限首次订阅月付 Max（$200/月）的客户，每客户一次；不适用年付，不与年付发布优惠叠加。",
     "steps": "每天太平洋时间 00:00 后登录活动页面打开当天那扇门，累计折扣在首次月付 Max 结账时使用。",
     "auto": "",
@@ -3390,7 +3395,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "vercel-holiday-bundle-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3411,7 +3416,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "首月后按 $25/月 自动续费（除非提前取消）；额外用量、席位与附加项另计",
     "duration": "首月 $10，之后 $25/月",
     "dateText": "2026-12-18 13:30 PST 至 2027-01-03 23:59:59 PST（美东 2027-01-04 02:59:59）。",
-    "note": "2026-12-30 复核 Vercel 官方 changelog（HTTP 200）：首月 $10 同时开通 Vercel Pro 与 Token Pass（Token Pass 最高含 $100 tokens 额度 + Pro $20 月度基础设施额度），活动期官方写 1:30pm PST on December 18, 2026 through 11:59pm PST on January 3, 2027（PST = UTC-8，美东 2027-01-04 凌晨约 02:59 EST）。仅限对 Token Pass 与 Pro 均为新客的团队；首月后未取消自动按 $25/月续费，额外用量、席位及附加项另计。Token Pass 额度只能用于 AI Gateway 上指定的 Token Pass 模型；不打算续费记得提前取消。",
+    "note": "2026-12-31 复核 Vercel 官方 changelog（HTTP 200）：首月 $10 同时开通 Vercel Pro 与 Token Pass，官方列明包含 Token Pass 最高 $100 tokens 额度、Pro $20 月度基础设施额度与首年 1 个合资格域名免费（One eligible domain free for the first year）；页面标签展示 Ergo 1.0、DeepSeek V4.1 Flash 1214、GLM 5.4 与 Vercel Pro。活动期官方写 1:30pm PST on December 18, 2026 through 11:59pm PST on January 3, 2027（PST = UTC-8，美东 2027-01-04 约 02:59 EST）。仅限对 Token Pass 与 Pro 均为新客的团队；首月后未取消自动按 $25/月续费，额外用量、席位及附加项另计。Token Pass 额度仅用于 AI Gateway 上指定模型，不打算续费请提前取消。",
     "eligible": "仅限此前从未开通过 Token Pass、也从未开通过 Vercel Pro 的新团队（Teams new to both Token Pass and Pro）。",
     "steps": "在官方 Changelog 或团队控制台打开活动页检查团队资格并购买组合。",
     "auto": "首月结束后按 $25/月自动续费，可随时取消",
@@ -3461,7 +3466,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "solar45-api-70off-jan6",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3482,7 +3487,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "活动结束后恢复常规 API 价",
     "duration": "至 2027-01-06（UTC）",
     "dateText": "官方写明至 2027-01-06（UTC），未单列具体时刻（UTC 日期结束通常对应美东前一日 19:00）。",
-    "note": "2026-12-30 复核 Upstage 官方博客（HTTP 200）：官方英文原文为「90% off through December 15 (UTC)」（12-15 前减免 90%，约一折）与 12-16 更新段「Solar Mini 4.5 API usage on Upstage Console and OpenRouter is now 70% off through January 6」（减免 70%，即付原价 30%、约三折，适用 Upstage Console 与 OpenRouter），延续至 January 6（UTC，对应 2027-01-06，未单列具体时刻；UTC 日期结束通常对应美东前一日 19:00）。原价 $0.10／$0.40 每百万 token 来自官方博客定价段，折后金额按比例折算供参考。Hermes Agent 中的免费路由是另一项并行福利（已另建卡片）。",
+    "note": "2026-12-31 复核 Upstage 官方博客（HTTP 200）：官方英文原文为「90% off through December 15 (UTC)」（12-15 前减免 90%，约一折）与 12-16 更新段「Solar Mini 4.5 API usage on Upstage Console and OpenRouter is now 70% off through January 6」（减免 70%，即付原价 30%、约三折，适用 Upstage Console 与 OpenRouter），延续至 January 6（UTC，对应 2027-01-06，未单列具体时刻；UTC 日期结束通常对应美东前一日 19:00）。原价 $0.10／$0.40 每百万 token 来自官方博客定价段，折后金额按比例折算供参考。Hermes Agent 中的免费路由是另一项并行福利（已另建卡片）。",
     "eligible": "Upstage Console 与 OpenRouter 的 API 调用用户。",
     "steps": "",
     "auto": "",
@@ -3493,7 +3498,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "slapjam-4-finalforge-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3518,7 +3523,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "非订阅权益，无自动续费；兑换码不可用于同一 FinalForge 账号重复使用。",
     "duration": "领码现已开放（限 1,000 码先到先得）；官方兑换窗口为 2026-12-29 09:00 UTC 至 2027-01-08 00:00 UTC。",
     "dateText": "领码进行中（1,000 码先到先得）；兑换期 2026-12-29 09:00 UTC 至 2027-01-08 00:00 UTC（美东 12-29 04:00 至 2027-01-07 19:00 EST）。",
-    "note": "2026-12-30 复核主办方 FinalForge 领码页、Slapjam 官网与 itch.io 官方比赛页（均 HTTP 200）：领码页写「1,000 codes」「$100 in FinalForge credits on top of the free credits for new accounts」「Claim now and redeem from December 29, 2026 at 09:00 UTC, when FinalForge launches. Codes expire on January 8, 2027 at 00:00 UTC」；itch.io 比赛页标为 10,000 FinalForge credits ($100)。当前已进入可兑换窗口（至 2027-01-08 00:00 UTC，美东 2027-01-07 19:00 EST）。每个 itch.io 账号/每人限领一个码、每个 FinalForge 账号限用一个码，1,000 码兑完即止（官方页仍公示在架，实际剩余库存未登录查看）；新 itch.io 账号需满 24 小时方可领码。注意「领码（Claim）」与在 FinalForge 账户内「兑换（Redeem）」是两步，官方页建议立即兑换或妥善保存。",
+    "note": "2026-12-31 复核主办方 FinalForge 领码页、Slapjam 官网与 itch.io 官方比赛页（均 HTTP 200）：领码页写「1,000 codes」「$100 in FinalForge credits on top of the free credits for new accounts」「Claim now and redeem from December 29, 2026 at 09:00 UTC, when FinalForge launches. Codes expire on January 8, 2027 at 00:00 UTC」；itch.io 比赛页标为 10,000 FinalForge credits ($100)。当前已进入可兑换窗口（至 2027-01-08 00:00 UTC，美东 2027-01-07 19:00 EST）。每个 itch.io 账号/每人限领一个码、每个 FinalForge 账号限用一个码，1,000 码兑完即止（官方页仍公示在架，实际剩余库存未登录查看）；新 itch.io 账号需满 24 小时方可领码。注意「领码（Claim）」与在 FinalForge 账户内「兑换（Redeem）」是两步，官方页建议立即兑换或妥善保存。",
     "eligible": "Slapjam #4 参赛者；须在比赛页完成报名与提交。",
     "steps": "在领码页用已参加 Slapjam #4 的同一 itch.io 账号登录并点「Get my code」领码；2026-12-29 02:00 UTC 起登录 FinalForge，在左下角用户名 → Settings → Usage and billing → Overview 的 Redemption code 处粘贴兑换。",
     "auto": "非订阅产品，无自动续费。",
@@ -3561,7 +3566,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "openkodo-christmas-annual-26",
     "e": "openkodo",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3582,7 +3587,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "次年按标准年付价续订；不与邀请码或优惠券叠加",
     "duration": "年付周期；附赠 PAYG 折扣用满封顶额度后恢复常规价",
     "dateText": "2026-12-25 至 2026-12-31 23:59:59 UTC（美东 12-31 18:59:59）。",
-    "note": "2026-12-30 复核官方活动页前端包（ChristmasPage-ByY6hREU.js，HTTP 200）与官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）核实：plan_promo 生效中，annual_percent=20、annual_only=true、allow_existing=true、round_to_dollar=true（适用 lite/go 存量升级/pro），ends_at 2026-12-31T23:59:59Z。附赠 PAYG 折扣按官价消费封顶：Lite 七折限前 $100、Pro 五折限前 $400（只作用于 1:1 个人 PAYG 钱包扣费，不作用于包月套餐额度）。年付免单抽奖：截止时所有有效年付用户自动得 1 次抽奖资格，2027-01-01 00:00 UTC 后以首个公开比特币区块哈希为种子抽 3 名全额退还本次年付。 2026-12-30 另核对圣诞页规则 01–03 原文，上述年付折上 20% OFF、PAYG 封顶与 BTC 免单抽奖条款均未变；官方注明现有 Go 已停售新购但老用户可折抵升级年付。",
+    "note": "2026-12-31 复核官方活动页前端包（ChristmasPage-3a5wBk6s.js，HTTP 200）与官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）核实：plan_promo 生效中，annual_percent=20、annual_only=true、allow_existing=true、round_to_dollar=true（适用 lite/go 存量升级/pro），ends_at 2026-12-31T23:59:59Z。附赠 PAYG 折扣按官价消费封顶：Lite 七折限前 $100、Pro 五折限前 $400（只作用于 1:1 个人 PAYG 钱包扣费，不作用于包月套餐额度）。年付免单抽奖：截止时所有有效年付用户自动得 1 次抽奖资格，2027-01-01 00:00 UTC 后以首个公开比特币区块哈希为种子抽 3 名全额退还本次年付。 2026-12-31 另核对圣诞页规则 01–03 原文，上述年付折上 20% OFF、PAYG 封顶与 BTC 免单抽奖条款均未变；官方注明现有 Go 已停售新购但老用户可折抵升级年付。",
     "eligible": "Lite / Pro 年付新购，或现有月付／低档套餐（含旧版 Go）升级年付（剩余天数按实付自动折抵）；12-01 起已购年付的老用户自动获对应 PAYG 折扣并进入抽奖池。",
     "steps": "在活动页打开年付套餐下单；直接访问链接带 /christmas（不带末尾斜杠，末尾加 / 会 404）。",
     "auto": "",
@@ -3593,7 +3598,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "openkodo-christmas-wallet-26",
     "e": "openkodo",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -3614,7 +3619,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "钱包本金与加赠永久有效、不可退款/提现/转让；解锁的模型折扣 30/45/60/90 天内有效",
     "duration": "加赠余额不过期；PAYG 折扣按档位 30–90 天",
     "dateText": "2026-12-25 至 2026-12-31 23:59:59 UTC。",
-    "note": "2026-12-30 复核官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）与圣诞页规则 01/04/06 原文（ChristmasPage-ByY6hREU.js，HTTP 200）核实：wallet_topup_bonus enabled=true，四档门槛 $100/$300/$500/$1,000，加赠 10%/15%/20%/25%，对应模型折扣有效期 30/45/60/90 天（多次充值自动取更高档位并顺延有效期），活动窗口 2026-12-25T00:00:00Z 至 2026-12-31T23:59:59Z；自定义单笔限 $100–$1,000（$1,000+ 联系 sales）。官方规则 04/06 明确：钱包本金与加赠概不退款、不可提现或转让（虽写余额永久有效但资金锁定在该平台）；解锁的模型折扣严格只作用于 1:1 PAYG 个人钱包扣费、绝不作用于个人或团队包月套餐额度，且不与其他模型折扣叠加（系统自动取单笔最高折扣）。",
+    "note": "2026-12-31 复核官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）与圣诞页规则 01/04/06 原文（ChristmasPage-3a5wBk6s.js，HTTP 200）核实：wallet_topup_bonus enabled=true，四档门槛 $100/$300/$500/$1,000，加赠 10%/15%/20%/25%，对应模型折扣有效期 30/45/60/90 天（多次充值自动取更高档位并顺延有效期），活动窗口 2026-12-25T00:00:00Z 至 2026-12-31T23:59:59Z；自定义单笔限 $100–$1,000（$1,000+ 联系 sales）。官方规则 04/06 明确：钱包本金与加赠概不退款、不可提现或转让（虽写余额永久有效但资金锁定在该平台）；解锁的模型折扣严格只作用于 1:1 PAYG 个人钱包扣费、绝不作用于个人或团队包月套餐额度，且不与其他模型折扣叠加（系统自动取单笔最高折扣）。",
     "eligible": "活动页单笔充值 $100–$1,000 的 1:1 个人钱包（更大金额需联系官方 sales）。",
     "steps": "在活动页钱包充值区选择档位支付（页面规则限制单笔 $100–$1,000）。",
     "auto": "",
@@ -4090,7 +4095,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "commandcode-crux-alpha-free-jan5",
     "e": "command",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -4112,7 +4117,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "预览结束后恢复模型标准计费或下线（以官方公告为准）",
     "duration": "stealth 预览期",
     "dateText": "免费至 2027-01-05 00:00 UTC（美东 2027-01-04 19:00）。",
-    "note": "2026-12-30 复核 Command Code 官方 Pricing & Limits 页（HTTP 200）Deals 区：crux-alpha:free 免费至「00:00 UTC on January 5」（原文写 January 5，承接 2027 年 1 月 5 日），并注明「while the stealth preview lasts」（stealth preview 可能无预告变更或下线，官方建议模型下线时切换其他模型）。免费时段至 2027-01-05 00:00 UTC（美东 2027-01-04 19:00 EST）。",
+    "note": "2026-12-31 复核 Command Code 官方 Pricing & Limits 页（HTTP 200）Deals 区 crux-alpha-free 卡片：选用 crux-alpha:free 输入、输出、缓存读取均 $0.00/百万 token，免费至「00:00 UTC on January 5」（承接 2027 年 1 月 5 日，即 2027-01-05T00:00:00Z，美东 1 月 4 日 19:00 EST）。模型为匿名厂商早期推理预览（1M 上下文），Go/GOAT/Pro/Max/Ultra/Team Pro 全档位可用。官方明示：账户须至少有 $1 额度才能开始会话（免费请求本身不扣 credits）；每个账号每日限 1,000 次请求（UTC 午夜重置）；免费请求不占单模型限额（GOAT/Pro 自动应用）。厂商可能保留提示词与输出用于训练，故不支持 CMD_ZDR=1 会话；stealth preview 可能无预告变更或下线，官方建议届时用 /model 切换。",
     "ends": "2027-01-05T00:00:00Z",
     "steps": "在 Command Code 模型选择器中选用 crux-alpha:free。"
   },
@@ -4483,7 +4488,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "cloudbase-ai-inspire-phase2-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -4513,7 +4518,7 @@ window.PUBLISHED_OFFERS = [
     "duration": "AI 资源包自申请成功之日起 6 个月有效；个人版环境权益同为 6 个月。",
     "steps": "小程序：微信公众平台 → 行业能力 → 小程序成长计划；小游戏：功能 → 游戏能力地图 → 研发能力 → AI 成长计划。报名并在页面按指引领取资源包。",
     "dateText": "二期活动期 2026-07-01 至 2026-12-31（官方文档口径）",
-    "note": "2026-12-30 复核官方文档（HTTP 200）表格与活动细则：二期（2026-07-01 ~ 2026-12-31）生文模型额度 10 亿 Token、生图模型额度 10 万张（二期视频模型额度为「—」）；二期当前文本模型列 hy4-flash、hy4、deepseek-v4.1-flash、deepseek-v4.1-flash-1017（另列已下线 hy3-preview／hy4-preview／hy3），当前生图模型 hy-image-v3.5-preview。关键限制：AI 资源包仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源使用（其他来源不可使用），自申请成功之日起 6 个月有效；代金券 6 个月内有效且仅限云开发产品；一个小程序帐号只能参与一次小程序成长计划（已领取资源不支持切换腾讯云账号或云开发环境），报名仅支持微信云开发环境（腾讯云环境需先转换）；生文单次输入 Token 不能超过 50k，超过触发风控暂停。另：官方表格列出三期（2027-01-01 ~ 2027-06-30）额度同为生文 10 亿/生图 10 万张并新增视频模型额度 14 亿 Token（需单独领取、pixverse-video-v7），但因官方同时写明「一个小程序帐号只能参与一次成长计划」，文档未说明二期已领用户能否在 1-01 再领三期，不另建三期卡误导重复领取，以活动页实际显示为准。",
+    "note": "2026-12-31 复核官方文档（HTTP 200）表格与活动细则：二期（2026-07-01 ~ 2026-12-31）生文模型额度 10 亿 Token、生图模型额度 10 万张（二期视频模型额度为「—」）；二期当前文本模型列 hy4-flash、hy4、deepseek-v4.1-flash、deepseek-v4.1-flash-1017（另列已下线 hy3-preview／hy4-preview／hy3），当前生图模型 hy-image-v3.5-preview。关键限制：AI 资源包仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源使用（其他来源不可使用），自申请成功之日起 6 个月有效；代金券 6 个月内有效且仅限云开发产品；一个小程序帐号只能参与一次小程序成长计划（已领取资源不支持切换腾讯云账号或云开发环境），报名仅支持微信云开发环境（腾讯云环境需先转换）；生文单次输入 Token 不能超过 50k，超过触发风控暂停。另：官方表格列出三期（2027-01-01 ~ 2027-06-30）额度同为生文 10 亿/生图 10 万张并新增视频模型额度 14 亿 Token（需单独领取、pixverse-video-v7），但因官方同时写明「一个小程序帐号只能参与一次成长计划」，文档未说明二期已领用户能否在 1-01 再领三期，不另建三期卡误导重复领取，以活动页实际显示为准。",
     "eligible": "需有微信小程序／小游戏账号并通过微信公众平台报名；每个小程序账号只能参与一次，报名后不支持切换腾讯云账号或云开发环境。",
     "lastDay": "2026-12-31"
   },
@@ -4521,7 +4526,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "scnet-newuser-tokens-dec26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -4547,7 +4552,7 @@ window.PUBLISHED_OFFERS = [
     "duration": "领取成功后实时到账，到账后有效期 30 天。",
     "steps": "官方标注领取步骤：STEP 01 注册超算互联网账号 → STEP 02 下载并登录客户端 → STEP 03 在客户端「新人专享」入口领取 Tokens；可在「用量查询」查看额度。",
     "dateText": "2026-11-06 00:00 至 2026-12-31 23:59（北京时间，官方规则）",
-    "note": "2026-12-30 复核官方 11.11 年终活动页（HTTP 200）新人礼02 规则与卡片：活动时间 2026-11-06 00:00 至 2026-12-31 23:59（官方中文活动口径），1 亿（100,000,000）Tokens 免费领；仅限活动期间新注册用户，每个新账号限领 1 次，每日库存有限售完即止（新用户按手机号、身份证、支付账号等多维信息判定同一自然人）。领取成功后实时到账，到账后有效期为 30 天；首期默认发放 GLM-5.3-Flash 模型额度（实际发放模型可能根据供应调整）。页面步骤指引需下载登录客户端在「新人专享」入口领取。赠送 Tokens 优先使用，用完后自动扣减现金余额（不想扣费须提前停止）。注意：本条与同站 MaaS 特惠专场页新客 1,000 万 Tokens 尝鲜包是否互斥或可叠加官方未说明，勿假定可同时领取；同页 0.1 元秒杀为付费商品未计入。（页面「活动已结束」弹窗默认 display:none、非已结束状态；正文仍展示至 12-31 与秒杀倒计时）",
+    "note": "2026-12-31 复核官方 11.11 年终活动页（HTTP 200）新人礼02 规则与卡片：活动时间 2026-11-06 00:00 至 2026-12-31 23:59（官方中文活动口径），1 亿（100,000,000）Tokens 免费领；仅限活动期间新注册用户，每个新账号限领 1 次，每日库存有限售完即止（新用户按手机号、身份证、支付账号等多维信息判定同一自然人）。领取成功后实时到账，到账后有效期为 30 天；首期默认发放 GLM-5.3-Flash 模型额度（实际发放模型可能根据供应调整）。页面步骤指引需下载登录客户端在「新人专享」入口领取。赠送 Tokens 优先使用，用完后自动扣减现金余额（不想扣费须提前停止）。注意：本条与同站 MaaS 特惠专场页新客 1,000 万 Tokens 尝鲜包是否互斥或可叠加官方未说明，勿假定可同时领取；同页 0.1 元秒杀为付费商品未计入。（页面「活动已结束」弹窗默认 display:none、非已结束状态；正文仍展示至 12-31 与秒杀倒计时）",
     "eligible": "仅限活动期间新注册用户，每个新账号限领 1 次，每日库存有限售完即止。官方按手机号、身份证号、支付账号、邮箱、设备 ID、IP 等多维信息综合判定同一自然人，关联多账号不视为新人。",
     "starts": "2026-11-06T00:00:00+08:00",
     "ends": "2026-12-31T23:59:59+08:00"
@@ -4626,7 +4631,7 @@ window.PUBLISHED_OFFERS = [
     "excludeRegions": [],
     "id": "fish-audio-s3-pro-free-api",
     "e": "events",
-    "checked": "2026-12-28",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "links": [
@@ -4657,11 +4662,11 @@ window.PUBLISHED_OFFERS = [
     "host": "Fish Audio",
     "first": "以请求头 model: s3-pro-free 调用与 s3-pro 相同的语音合成模型，价格 $0.00 / 百万 UTF-8 字节（付费 s3-pro 为 $15.00 / 百万 UTF-8 字节）；$0 余额即可调用。",
     "renew": "非订阅产品，无续费；触发并发限制返回 429（原生 API 不带 Retry-After，建议指数退避重试）。",
-    "duration": "官方文档未注明免费端点截止日期（2026-12-28 核验现行有效）",
+    "duration": "官方文档未注明免费端点截止日期（2026-12-31 核验现行有效）",
     "platform": "Fish Audio API（POST /v1/tts、带时间戳路由及 TTS WebSocket）",
     "steps": "注册 Fish Audio 开发者账号并创建 API Key，在 TTS 请求中设置 model: s3-pro-free 请求头调用。",
     "dateText": "未注明截止日期（官方文档现行有效）",
-    "note": "限测试、原型与开发用途并受公平使用（fair-use）限制；latency:\"low\" 会被接受但按 balanced 延迟执行，仅支持默认语速与音量；不含企业版 TTFA/DPA/ZDR 保证。从未充值或付费的团队并发上限为每产品 5 个 API 并发请求。该端点取代了旧 s2.1-pro-free。第三方汇总曾标 2027-01-01 截止，官方文档未列该截止日期，本条不采用。另官方文档称新开发者账号在 Get Started 页「可能」获一次性免费 API 赠额（未承诺必有及固定金额），不计入本条。",
+    "note": "2026-12-31 复核 Fish Audio 官方模型文档（https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro，HTTP 200）与官方定价页（https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits，HTTP 200）：仍列出免费档「Try S3 Pro for free: send model: s3-pro-free」，定价表 s3-pro 为 $15.00 / M UTF-8 bytes、s3-pro-free 为 $0.00 / M UTF-8，说明为 same model at $0 under fair-use limits, for testing, prototyping, and development。官方文档仍未给出 s3-pro-free 的截止日期（第三方汇总曾写 2027-01-01，不采用）。限测试/原型/开发用途并受公平使用限制；latency:\"low\" 参数会被接受但按 balanced 延迟执行。注意官方定价页另列旧模型 s1 (deprecated, retiring December 31, 2026)，那是旧 s1 的退役日期，不是 s3-pro-free 截止。",
     "eligible": "持有 Fish Audio API Key 的开发者；官方快速上手明确 $0 余额可调用 s3-pro-free。"
   },
   {
@@ -4988,7 +4993,7 @@ window.PUBLISHED_OFFERS = [
   {
     "id": "slapjam-4-quadcode-credits-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "title": "Slapjam #4 · Quadcode AI 前 1,000 名兑换赠 1,000 积分",
@@ -4999,7 +5004,7 @@ window.PUBLISHED_OFFERS = [
     "regular": "非付费折扣，按赠送积分计",
     "duration": "限量 1,000 名先到先得、兑完即止；官方未单独公布该活动码失效日期",
     "dateText": "名额制（前 1,000 名兑换，2026-12-30 官方页公示在架）；Slapjam #4 比赛期为 2026-12-29 至 12-31 UTC",
-    "note": "2026-12-30 复核 Slapjam 官网（HTTP 200）与 itch.io 官方比赛页（HTTP 200），官方原文为「The first 1,000 entrants to redeem get 1,000 free Quadcode AI credits. Quadcode's team posts fresh codes in #quadcode-ai on our Discord. If they are used up, ask there or message the team. Enter your code in the promo code field when you create your account at quadcode.ai, or under Apply promo code in your profile. One per Quadcode AI account.」。重要更正：今日核对 Slapjam 官网、itch.io 比赛页与 Quadcode 官网（quadcode.ai，HTTP 200），官方页面均未公布固定静态码「SLAPJAM4」，而是团队在 Discord #quadcode-ai 发布新码，故更正 steps 中此前未经官方页证实的固定码写法并附官方 Discord 入口。官方未写活动码截止日（只限前 1,000 名兑换者，兑完即止），故不设 ends/lastDay。官方另预告 Quadcode AI 将在其 Discord 自办 $300 现金赛（2027-01-01 前公布细则），属 Quadcode 自行运营的独立比赛，未并入本条。",
+    "note": "2026-12-31 复核 Slapjam 官网赞助权益区（HTTP 200）与 itch.io 官方比赛页（HTTP 200），官方规则未变：The first 1,000 entrants to redeem get 1,000 free Quadcode AI credits. Quadcode's team posts fresh codes in #quadcode-ai on our Discord. If they are used up, ask there or message the team. Enter your code in the promo code field when you create your account at quadcode.ai, or under Apply promo code in your profile. One per Quadcode AI account. 官方公布的是团队在 Discord #quadcode-ai 发新码（不是固定静态码 SLAPJAM4）；未公布固定截止日（限前 1,000 名兑换者，兑完即止），故不设 ends/lastDay。本轮未重复抓取 quadcode.ai 站内页（沿用上轮链接）。另 Slapjam 页提及 Quadcode 自办的独立 $300 现金赛，属其自行运营赛事未并入本条。",
     "steps": "按 Slapjam 官方说明，先到 Slapjam 官方 Discord 的 #quadcode-ai 频道获取 Quadcode 团队发布的公开兑换码（用完后可在该频道询问或私信团队）；再前往 quadcode.ai 创建账号时在 promo code 栏填入该码，或在账号个人资料页（profile）的「Apply promo code」处输入兑换。",
     "eligible": "Slapjam #4 参赛人群（官方写 first 1,000 entrants to redeem）；每个 Quadcode AI 账号限一次。官方未公布额外地区或绑卡限制（未登录 Quadcode 控制台实测）。",
     "packs": [],
@@ -5030,7 +5035,7 @@ window.PUBLISHED_OFFERS = [
   {
     "id": "slapjam-4-meshy-month-discount-26",
     "e": "events",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "合作方已核验",
     "fixed": "进行中",
     "title": "Meshy 首个月付套餐减 70%（Slapjam #4 渠道，限新客）",
@@ -5042,7 +5047,7 @@ window.PUBLISHED_OFFERS = [
     "duration": "首个月付订阅；活动码有效至 2027 年 1 月 31 日（官方未标具体时刻与时区）",
     "dateText": "至 2027-01-31（Slapjam 官网与 itch.io 比赛页均写 until January 31, 2027，未注时区）",
     "lastDay": "2027-01-31",
-    "note": "2026-12-30 在 Slapjam 官网（Gold sponsor Meshy 权益段）与 Slapjam #4 itch.io 官方比赛页核对到相同原文：New Meshy customers get 70% off their first month of a monthly plan with the code SLAPJAM70 until January 31, 2027, or 60% off with SLAPJAM60。Meshy 自有 promo-code 页面对 curl 返回 403 未能直读，本条来源为 Slapjam 赛事官方渠道（故标合作方已核验），实际折后价以 Meshy 账户 Redeem 后结账页为准。本条为月付首月折扣，与「年付首年八折」（meshy-annual-20-dec2026）是不同活动。比赛前三名另各赢 3 个月 Meshy Premium 实物奖励（3 个名额，属赛事奖品不另立优惠卡）。 2026-12-30 补充：Meshy 自有 promo-code 页面对 curl 今日仍返回 403，但 Meshy 官方帮助中心折扣兑换说明（help.meshy.ai/en/articles/10447322，HTTP 200）确认优惠码在应用内左侧栏礼物图标 → Redeem Code 兑换为账户券、每单自动取最大折扣且不叠加、不支持 PayPal 付款。",
+    "note": "2026-12-31 在 Slapjam 官网（https://slapjam.ai/，HTTP 200）与 Slapjam #4 itch.io 比赛页（https://itch.io/jam/slapjam-ai-4，HTTP 200）核对到相同原文未变：New Meshy customers get 70% off their first month of a monthly plan with the code SLAPJAM70 until January 31, 2027, or 60% off with SLAPJAM60。Meshy 自有 promo-code 页（https://www.meshy.ai/promo-code）今日对 curl 仍返回 403 未直读，本条来源为 Slapjam 赛事官方渠道（保留合作方已核验），折后价以 Meshy 结账页为准。本卡为月付首月折扣，与年付首年八折（meshy-annual-20-dec2026）是不同活动。",
     "steps": "登录 Meshy，点击左下角礼物图标（gift icon），在 Redeem Code 处输入公开活动码 SLAPJAM70 并点击 Redeem，再选择月付套餐结账。",
     "eligible": "Meshy 新客户（New Meshy customers），仅限月付套餐（monthly plan）首月；活动页未列额外国家/地区或绑卡限制。",
     "packs": [],
@@ -5069,7 +5074,7 @@ window.PUBLISHED_OFFERS = [
   {
     "id": "openkodo-christmas-team-26",
     "e": "openkodo",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "evidence": "官方已核验",
     "fixed": "进行中",
     "title": "OpenKodo Team 团队版 · 3–20 席首期订阅立减 10%–25%",
@@ -5079,7 +5084,7 @@ window.PUBLISHED_OFFERS = [
     "renew": "优惠作用于首期订阅（First-period off）；后续周期按常规价结算（表头写「首期订阅折扣」，续费后金额以账单/结算页为准）。银行卡自动月付，支付宝/微信/USDT 为一次性单月（30 天）直付不自动续费。",
     "duration": "活动窗口 2026-12-25 00:00:00 至 2026-12-31 23:59:59 UTC（美东 12-25 04:00 至 12-31 18:59:59 EST）",
     "dateText": "2026-12-25 至 2026-12-31 23:59:59 UTC（美东 12-31 18:59:59）。",
-    "note": "2026-12-30 实读官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）、官方活动页前端包 ChristmasPage-ByY6hREU.js（HTTP 200）与 Event Terms & Conditions 规则 05/06 核实：接口 team_promo enabled=true、window 2026-12-25T00:00:00Z 至 2026-12-31T23:59:59Z、tiers 3/6/10/20 席对应 percent 10/15/20/25；圣诞页 Team 表格标「首期订阅折扣 / First-period off」与上列折后单席价。规则 05 补充：支持个人套餐升级至 Team（按实付剩余天数折抵）；10 席及以上额外解锁指定模型与 Claude & GPT 的 PAYG 溢出折扣（圣诞页表格列 10–19 席指定模型 PAYG -35%、Claude & GPT -10%，20 席 -50% / -15%），严格限 PAYG 钱包溢出扣费、与有效席位数绑定（减席或取消订阅后失效）；微信支付与 USDT 单月开通仅限本圣诞活动页支持；2026-12-01 起至活动前已开通 Team 的用户自动享对应 PAYG 折扣且首期阶梯差额自动返还至 1:1 个人钱包（不可退款、永久有效）。规则 06：所有解锁的模型折扣只作用于 1:1 PAYG 钱包扣费、不作用于包月套餐额度且不叠加（取单笔最高折扣）。本活动与个人年付 8 折、1:1 钱包充赠为并行不同活动。",
+    "note": "2026-12-31 实读官方公开接口 api.openkodo.ai/api/public/plans（HTTP 200）、官方活动页前端包 ChristmasPage-3a5wBk6s.js（HTTP 200）与 Event Terms & Conditions 规则 05/06 核实：接口 team_promo enabled=true、window 2026-12-25T00:00:00Z 至 2026-12-31T23:59:59Z、tiers 3/6/10/20 席对应 percent 10/15/20/25；圣诞页 Team 表格标「首期订阅折扣 / First-period off」与上列折后单席价。规则 05 补充：支持个人套餐升级至 Team（按实付剩余天数折抵）；10 席及以上额外解锁指定模型与 Claude & GPT 的 PAYG 溢出折扣（圣诞页表格列 10–19 席指定模型 PAYG -35%、Claude & GPT -10%，20 席 -50% / -15%），严格限 PAYG 钱包溢出扣费、与有效席位数绑定（减席或取消订阅后失效）；微信支付与 USDT 单月开通仅限本圣诞活动页支持；2026-12-01 起至活动前已开通 Team 的用户自动享对应 PAYG 折扣且首期阶梯差额自动返还至 1:1 个人钱包（不可退款、永久有效）。规则 06：所有解锁的模型折扣只作用于 1:1 PAYG 钱包扣费、不作用于包月套餐额度且不叠加（取单笔最高折扣）。本活动与个人年付 8 折、1:1 钱包充赠为并行不同活动。",
     "eligible": "Team 团队版 3–20 席订阅（20 席以上联系 官方 sales 邮箱（见活动页条款））；个人套餐可升级至 Team 并享首期阶梯折扣（剩余周期折抵）。每席月度额度池按官方结算弹窗为 $200 官价额度。",
     "steps": "打开 OpenKodo 圣诞活动页 /christmas 的「03 · Team 团队版阶梯特惠」区，选择席位数档位与支付方式（银行卡订阅 / 支付宝单月 / 微信单月 / USDT 单月）直接下单；未登录会先跳转登录并回到活动页。",
     "auto": "银行卡为自动月付续费；支付宝/微信/USDT 单月为 30 天一次性直付、不自动续费。",
@@ -5292,5 +5297,82 @@ window.PUBLISHED_OFFERS = [
         "https://www.meshy.ai/pricing"
       ]
     ]
+  },
+  {
+    "excludeRegions": [],
+    "id": "qiniu-conatus-free-2026",
+    "e": "events",
+    "checked": "2026-12-31",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "七牛云 Conatus 免费模型活动详情页（官方）",
+        "https://www.qiniu.com/ai/free-models/conatus-2026"
+      ],
+      [
+        "七牛云 AI 大模型平台首页（官方）",
+        "https://www.qiniu.com/ai"
+      ]
+    ],
+    "packs": [],
+    "regions": [
+      "CN"
+    ],
+    "conditions": [
+      "需实名认证",
+      "每日免费额度限量"
+    ],
+    "claim": "https://www.qiniu.com/ai/free-models/conatus-2026",
+    "title": "七牛云 Conatus 免费模型 · 实名用户每日 1 亿 Token",
+    "kind": "免费 API",
+    "host": "七牛云",
+    "first": "模型 ID qiniu/conatus-free：完成实名认证后每日免费 1 亿 Token（按输入＋输出 Token 计量，含缓存输入），免费额度内不扣账户余额。",
+    "renew": "非订阅产品、无续费；每日 00:00（北京时间）重置免费额度，当日未用不结转；活动结束后停止调用且不自动转付费。",
+    "regular": "本模型本期不提供按量付费；额度用尽后请求直接被拒绝，不扣余额、不自动切换收费模型。",
+    "duration": "活动期至 2027-01-31 23:59（北京时间，官方详情页口径）",
+    "billing": "免费额度内免费；本期不支持超额按量付费",
+    "auto": "不自动扣费、不自动开通订阅或购买资源包；每日免费额度自动重置",
+    "cancel": "非订阅权益，无需取消订阅；不使用即可",
+    "platform": "七牛云统一 API（BaseURL https://api.qnaigc.com/v1，兼容 Completions 与 Messages 协议）",
+    "steps": "登录七牛云并完成实名认证 → 在控制台模型页创建 API Key → 以模型 ID qiniu/conatus-free 调用 https://api.qnaigc.com/v1。",
+    "dateText": "详情页写 2026-10-24 00:00 至 2027-01-31 23:59（北京时间）；首页卡片仍标 10.24–12.31，两者口径不一致。",
+    "eligible": "已登录、完成实名认证且未受风控限制的七牛云账号；同一账号下所有 API Key 共享每日免费额度。",
+    "note": "2026-12-31 实读七牛云官方活动详情页（https://www.qiniu.com/ai/free-models/conatus-2026，HTTP 200）与七牛云 AI 首页（HTTP 200）：详情页正文、「活动时间与结束规则」模块与 FAQ 均明确写活动期为 2026 年 10 月 24 日 00:00 至 2027 年 1 月 31 日 23:59（FAQ 注明北京时间），结束后停止调用、不自动转付费或切模型；但七牛云 AI 首页卡片与详情页摘要标签仍标「10.24 - 12.31」，页面内部口径不一致。本条 ends 采用详情页完整起止模块与 FAQ 的 2027-01-31T23:59:59+08:00 并在 dateText 提示差异（亦可在控制台查看活动剩余时间）。模型 ID qiniu/conatus-free（聚合多个顶级模型的匿名融合模型，1M 上下文、128K 最大输出，支持工具调用/深度思考/结构化输出）。未认证账号为 0 额度；已实名认证用户每日 1 亿 Token 免费（按输入＋输出 Token 计量，命中缓存的输入也计入），同一账号所有 API Key 共享，每日 00:00（北京时间）重置且不结转。另有「任意一笔大于 100 元且已到账的充值（多笔不累计，买资源包或订阅不计入）可将每日免费上限提至 10 亿 Token」的可选规则——这是额度提升而非领取 1 亿免费额度的前提，不充值也能每天免费使用 1 亿；提升通常到账后数秒至十几分钟生效，当日已用量不清零。额度用尽直接拒绝请求，不扣账户余额、资源包、订阅额度或积分，也不自动切换收费模型。"
+  },
+  {
+    "excludeRegions": [],
+    "id": "commandcode-glyph-cluster-free-preview",
+    "e": "command",
+    "checked": "2026-12-31",
+    "evidence": "官方已核验",
+    "fixed": "进行中",
+    "links": [
+      [
+        "Command Code 官方 Pricing & Limits（Deals）",
+        "https://commandcode.ai/docs/resources/pricing-limits"
+      ]
+    ],
+    "packs": [],
+    "regions": [
+      "MULTI"
+    ],
+    "conditions": [
+      "每日限 1,000 次",
+      "需账户有 $1 额度"
+    ],
+    "claim": "https://commandcode.ai/docs/resources/pricing-limits",
+    "title": "Command Code · glyph-cluster:free 预览模型限时免费",
+    "kind": "模型限免",
+    "host": "Command Code",
+    "first": "选用 glyph-cluster:free 调用免费（输入、输出、缓存读取均 $0.00/百万 token），每个账号每日最多 1,000 次请求。",
+    "renew": "预览结束或模型下线后按官方当时规则；stealth preview 可能无预告变更或结束。",
+    "regular": "非订阅新档；免费期输入、输出、缓存读取均 $0.00/百万 token",
+    "duration": "stealth 预览期（官方写 while the stealth preview lasts，未给固定截止日）",
+    "dateText": "stealth 预览期免费（未公布固定截止日，可能随时无预告变更或下线）",
+    "platform": "Command Code CLI / 客户端（/model 选择 glyph-cluster:free）",
+    "steps": "在 Command Code CLI 中用 /model 选择 glyph-cluster:free；GOAT 与 Pro 档位自动应用折扣。",
+    "eligible": "Command Code 全部客户档位可用（官方列 Go、GOAT、Pro、Max、Ultra、Team Pro）；开始会话前账户须至少有 $1 额度。",
+    "note": "2026-12-31 实读 Command Code 官方 Pricing & Limits 页（HTTP 200）Deals 区 glyph-cluster-free 卡片：Glyph Cluster 为匿名厂商 stealth 预览推理模型（256K 上下文，支持 low/medium/high/xhigh 推理档），选用 glyph-cluster:free 时输入/输出/缓存读取均 $0.00/百万 token，100% 折扣自动生效；每个账号每日限 1,000 次请求（UTC 午夜重置），免费请求不计入单模型额度限制。官方要求账户至少有 $1 额度才能开始会话（免费请求本身不扣 credits）。因厂商可能保留提示词与输出并用于训练，该模型不在 CMD_ZDR=1 会话中运行。预览可能无预告变更或下线（官方建议下线时用 /model 切换其他模型），故不填 ends/lastDay。与有明确截止日的 crux-alpha:free（至 2027-01-05 00:00 UTC）是两条并行免费预览模型。"
   }
 ];
