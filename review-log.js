@@ -1,5 +1,52 @@
 window.REVIEW_LOG=[
   {
+    "date": "2026-12-30",
+    "area": "14 天内到期滚动复核、SCNet MaaS 延期更正与 6 项官方新优惠补充",
+    "summary": "① 经官方页面/官方接口实读刷新 checked 至今日的 31 条既有条目（另有新增 6 条见③），主要为 14 天内到期项及今日仍在进行的节日期活动：Gemini 3.6/3.8 Flash Standard 阶段价至 12-31、ChatGPT Business Fast 按标准费率至 12-31（同页注 11-23 至 12-07 创建工作区双倍周用量亦持续至 12-31）、Google 美国学生 12 个月 AI Pro 免费（12-31 前兑换）与非美学生 Plus 来源冲突复核（加拿大 FAQ 今日仍写旧优惠已于 2025-12-09 结束，保留来源冲突与排除地区）、Asari 官网仍无 $20/12-31 文案（保留有效性待确认与原 lastDay）、腾讯云 TokenHub 新人体验包至 12-31、Vercel Fish Audio 两款模型限免至 12-31、Lovable 移动 App 首提示词免费（补明上限 20 credits、每工作区一次）、LangSmith raven-1 在线评估（官方原文 free until December 31, 2026）与 Plus 新订阅者至年底免费、云开发成长计划二期至 12-31（核对模型清单与三类调用来源限制，并在 note 说明三期新增 14 亿视频 Token 及「一个小程序只能参与一次」规则，不另建三期卡避免误导重复领取）、Slapjam #4 Nimble Fox / FinalForge / Quadcode / Meshy 四项赞助权益、SCNet 1 亿 Tokens 新人礼（补每日库存限量与 30 天有效期）、Kiro 年末 10,000 积分（补全官方排除国家/地区完整文字名单并把 CATALOG 存在的精确国家代码写入 excludeRegions）、OpenKodo 年付折上 20% OFF 与 1:1 钱包充赠（官方公开接口 + ChristmasPage 包 01–06 规则原文复核）、Copilot Adaptive 审查减 30%（补明无需 prompt 自动生效、活动前设置同享）、Sybil 开放模型免费（至 2027-01-01 09:00 PT）与 Ten Door（12-30 门 Open now、12-22–29 已 Closed，今日起开齐余下两扇最多 5%）、Skydive 试用（至 2027-01-02 10:00 PT）、Claude 2 倍用量（至 2027-01-03 16:00 PT）与贴纸（Order by 2027-01-03）、Vercel 节日 $10 Pro+Token Pass（至 2027-01-03 23:59 PST）、Command Code crux-alpha:free（至 2027-01-05 00:00 UTC）、Upstage Solar Mini 4.5 Hermes 免费与 API 减免 70%（至 1-06 UTC）。② 重要更正与核验通道突破：SCNet MaaS 新客 1,000 万 Tokens 官方活动期由 2026-12-31 延长至 2027-02-28 23:59（横幅 2026.08.13～2027.02.28，规则第一条一致），已更新 ends/dateText（模真真清单仍写 01-01 截止，以官方为准）；WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 限免经 X 官方 oEmbed 接口（publish.twitter.com，HTTP 200，provider 为 X）读到 @WorkBuddy_AI 12-14 原帖「FREE through the end of December」，刷新 checked 至今日并附官方 oEmbed 链接；Slapjam Quadcode AI 条目更正：官方页未公布固定码 SLAPJAM4，更正 steps 为官方原文的 Discord #quadcode-ai 领新码流程并附官方 Discord 链接；Slapjam FinalForge 补充「在新账号免费额度之上再送 $100（10,000 积分）」。③ 新增 6 条官方已核验公开活动：OpenKodo Team 3–20 席首期立减 10%–25%（至 2026-12-31 23:59:59 UTC，含个人升 Team 折抵与 10 席以上 PAYG 溢出折扣规则）、火山方舟 Agent/Coding Plan 指定模型抵扣系数优惠（deepseek-v4.1-flash-1214 系数 0.75 至 2027-01-31，kimi-k3.2-flash 至 2027-01-05 等）、火山方舟 Agent Plan Small/Medium 首两个月 2.5 折 ¥9.9/¥49.9（至 2027-03-31；另核实 Coding Plan 2.5 折普惠已于 2026-11-08 结束，未误采）、阿里云百炼 Coding Plan Pro 新客首月 ¥39.9（每日 09:30 UTC+8 补名额）、智谱 AutoClaw 新用户注册领 2 亿 tokens（价值 ¥120）、Meshy Pro 新用户完成新手任务赠 300 积分与徽章（Meshy 官方帮助中心）。④ 未核成保留原 checked：Perplexity Education Pro（p-edu，官方帮助中心 403，保留 11-26）、OpenDesign 新默认工作区 $0.50 赠额（od-starter-credit，billing 帮助页 403、go.open-design.ai 未见 $0.50 文案，保留 11-26）、Meshy 首年码 MESHYYEAR20（meshy-annual-20-dec2026，promo-code 与 pricing 均 403；官方帮助中心虽证实常年月付对比年付「always 20% off」，但那是另一长期年付优惠而非该首年公开码，故不混用，保留 12-14 与原 lastDay 12-31）、Meshy Z-Axis（m-meshy-zaxis-26，z-axis-awards 403，保留 11-27）。WorkBuddy 国际版 Hy4.1 Flash 限免官方文档（定价/积分/更新日志/llms.txt）仍未列该文案，保留原 checked（12-27）与「待核实」，仅在 note 补记今日复核情况。",
+    "links": [
+      [
+        "OpenKodo 官方公开套餐/活动接口",
+        "https://api.openkodo.ai/api/public/plans"
+      ],
+      [
+        "OpenKodo 圣诞年末活动页",
+        "https://openkodo.ai/christmas"
+      ],
+      [
+        "超算互联网 MaaS 特惠专场官方页（延期至 2027-02-28）",
+        "https://www.scnet.cn/home/subject/maas/index.html"
+      ],
+      [
+        "X 官方 oEmbed 接口（WorkBuddy 原帖）",
+        "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FWorkBuddy_AI%2Fstatus%2F2132550219271479469&omit_script=true"
+      ],
+      [
+        "火山方舟官方模型抵扣系数活动文档",
+        "https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount?lang=zh"
+      ],
+      [
+        "火山方舟官方 Agent Plan 2.5 折规则",
+        "https://docs.volcengine.com/docs/ark/agent-plan-personal-universal-promotion?lang=zh"
+      ],
+      [
+        "阿里云百炼 Coding Plan 官方文档",
+        "https://help.aliyun.com/zh/model-studio/coding-plan"
+      ],
+      [
+        "智谱 AutoClaw 官网新人福利",
+        "https://autoclaw.zhipuai.cn/"
+      ],
+      [
+        "Meshy 官方帮助中心 Pro 新手任务说明",
+        "https://help.meshy.ai/en/articles/12988358-pro-plan-on-boarding-tasks-how-to-complete-quests-to-unlock-free-credits"
+      ],
+      [
+        "微信云开发小程序成长计划官方文档",
+        "https://docs.cloudbase.net/ai/ai-inspire-plan"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-29",
     "area": "14 天内到期滚动复核、Google 海外学生优惠冲突更正与新公开活动补充",
     "summary": "① 经官方页/官方接口实读刷新 checked 至今日（14 条）：Claude 年末 2 倍用量（至 2027-01-03 16:00 PT）与免费贴纸包、Kiro 年末赠 10,000 积分、Sybil 全开放模型免费（至 2027-01-01 09:00 PT）与 Ten Door 开门折扣、Copilot 自动 Adaptive 审查 30% off（补充无需 prompt 自动生效）、Google 美国学生 12 个月 AI Pro 免费（12-31 前兑换）、腾讯云 TokenHub 新人免费体验包（12-31 截止、额度 1 年有效）、Asari 项目赠额（官网仍只挂申请表单、未见 $20/12-31 文案，保留有效性待确认与原 lastDay）、OpenKodo 圣诞年付与钱包充赠（官网为 JS 空壳，改经官方页面 JS 包与官方公开接口 api.openkodo.ai/api/public/plans 实读确认 enabled 及 12-31 23:59:59 UTC 截止）、Slapjam #4 Nimble Fox $100 领码页。② 重要更正：Slapjam FinalForge 官方将兑换开始时间由 12-29 02:00 UTC 改为 09:00 UTC（FinalForge 上线时，本次核对时已开放），itch.io 页标 10,000 积分=$100，已同步更正；Sybil Ten Door 今日 12-29 门 Open now（12-22–28 已 Closed，今日起开齐余下 3 扇最多 7.5%）；美国以外学生 AI Plus 免费一年官方口径冲突——通用条款仍写 12-31 前兑换，但帮助中心仅列美国 12 个月 Pro 免费与非美付费组合，且原引用的加拿大官方页明确写旧学生优惠已于 2025-12-09 结束，故改标「来源冲突」「有效性待确认」并在原有排除地区基础上补排除加拿大（id 不变）。③ 新增 6 条公开活动（均回官方页核实）：Capy Free 每月 100 审查积分与 4 款免费模型（注明仅 Particle-1 全球免费、其余 3 款限美加英澳网页/桌面且无 ZDR）、Tinker Inkling-2-Mini 带 :free 后缀 ID 免费 64K LoRA 训练/采样（注明须预付账户正余额且存储 $0.10/GB/月另计费）、华硕指定笔记本赠 3 个月 Google AI Pro/Plus（Redeem by 2027-09-10，兑换即替换现有套餐）、ChatGPT Business 联想出厂预装电脑赠工作区额度（官方帮助页 20 小时前更新）、Slapjam #4 Quadcode AI 前 1,000 名 1,000 积分、Slapjam #4 Meshy 新客月付首月减 70%（至 2027-01-31）。④ 未核成保留原 checked：Perplexity Education Pro、OpenDesign billing 帮助页、Meshy promo-code 与 z-axis 页均仍 403（保留 11-26／11-14 等原日期）；WorkBuddy 国际版官网首页/定价为 JS 空壳，官方文档定价与模型配置页未列 DeepSeek V4.1 Flash 1214 限免至 12-31 或混元 Hy4.1 Flash 限免至 2027-01-31 文案，两者保留原 checked（12-15／12-27 待核实）。",
