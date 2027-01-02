@@ -1,5 +1,52 @@
 window.REVIEW_LOG=[
   {
+    "date": "2027-01-02",
+    "area": "跨年到期批次复核、Slapjam #4 领码窗口更正、CloudBase 三期与 3 项新免费/教育优惠",
+    "summary": "① 按美东今日 2027-01-02，共 40 条既有条目在官方页面或官方公开接口实读 HTTP 200 后刷新 checked 至今日。② 重要更正与跨年口径：a) Slapjam #4 的 $100 Nimble Fox 领码页今日仍开放（写 while supplies last，须先在 itch.io 加入 Slapjam #4 并用同一账号登录），原卡误将比赛交件截止 2026-12-31 15:00 UTC 当 ends 提前归历史，已移除 ends 恢复进行中（id 不变，库存以登录后为准）；FinalForge $100 领码页亦仍开放（1,000 码赠完即止，兑换至 2027-01-08 00:00 UTC 未变），Quacode 1,000 积分与 Meshy SLAPJAM70/60（至 1-31）官方说明未变。b) Sybil 定价页写明 There is no free plan（全模型限免结束）；Ten Door 开门期已结束不可再开新门，但已解锁门折扣官方写 1 月 31 日前登录使用，且同页写 Plans are not on sale right now（套餐暂停售），故 Ten Door 卡改为 lastDay 2027-01-31、有效性待确认。c) Google One 学生优惠官方原条款仍写须于 2026-12-31 前兑换（未延期，帮助页仍展示说明），美国与非美学生两卡 fixed 改已结束（非美保留来源冲突标签）。d) 腾讯 TokenHub 新人包（官方文档最近更新仍 12-24、写截至 12-31）、Vercel Fish Audio 两款模型（Changelog 仍写至 12-31）、OpenKodo 三项圣诞促销（官方公开接口 plan_promo/team_promo/usage_promo/wallet_topup_bonus 均已为 null）、CloudBase 成长计划二期均已结束，fixed 同步改已结束。e) OpenDesign go.open-design.ai 今日 Year-End 仍启用且无固定结束时间，Unlimited 模型权益由 10 款更新为 11 款，月付首单 8 折 4 档仍在（pricing/billing 旧帮助页 403 未重读、已在 note 说明）；火山方舟抵扣系数活动复核未变（kimi-k3.2-flash 子项至 1-05 23:59:59）。③ 即将到期批次核验未延期：Skydive（至今日 1-02 10:00 PT）、Claude 2x（至 1-03 16:00 PT）与贴纸（1-03 前下单）、Vercel $10 组合（至 1-03 23:59 PST）、Command Code crux-alpha:free（至 1-05 00:00 UTC）、Upstage Solar Mini 4.5 Hermes 免费与 API 3 折（至 1-06 UTC）。Qoder 6 项 TBA 活动、OpenAI Business/个人插件 4 项、Command Code boosted/glyph、DreamTo 首周充赠亦经官方页复核在架刷新 checked。④ 新增 4 条官方已核验：CloudBase 小程序成长计划三期（2027-01-01 至 06-30，10 亿生文＋10 万生图＋14 亿视频 Token；明确「一个小程序帐号只能参与一次」，面向未参加过成长计划的小程序，视频限企业主体且需单独领取）；Command Code flint-v1.1:free 与 beam-contributor:free（每日 1,000 次、需账户 $1 额度、不支持 CMD_ZDR=1，后者为贡献者条款可能用提示词训练；免费档期间免费无固定截止）；TRAE 国内版学生认证 2,000 积分（官方页 SSR 与官方脚本核实：豆包账号登录＋抖音 APP 认证，提示非首次绑定不符合领取条件；顶部 3,500 含注册 1,000 与每月首登 500；公开页未给统一截止日）。⑤ 未核成与未收录：Perplexity Education Pro 两帮助页 403（checked 保留 11-26）、OpenDesign billing/pricing 旧页 403（od-starter-credit 保留 11-26）、Meshy promo-code 与 z-axis 403（分别保留 12-14、11-27）、WorkBuddy 国际版首页 200 但为 JS 空壳（hy41-flash 保留 12-27 待核实）；Gemini API pricing 静态 HTML 正文未渲染（阶段价卡已按 12-31 lastDay 自动归历史，未改 checked）；其余 lastDay/ends 已到期的 12-31 条目由前端自动归历史、未重读的不改 checked。豆包教师 6 个月免费（官方 meta 确认 6 个月，但截止日与详细规则未在官方公开文本核到，模真真写至 1-31）、元宝搜索 MCP 免费额度（官方页写以活动专区页为准未直读）仅作线索未建卡；Slapjam #5（1-29 至 1-31）官方页已开但尚无工具赞助赠额，未建卡。",
+    "links": [
+      [
+        "Slapjam #4 Nimble Fox 官方领码页（仍开放）",
+        "https://slapjam.ai/nimblefox/"
+      ],
+      [
+        "Slapjam #4 FinalForge 官方领码页",
+        "https://slapjam.ai/finalforge/"
+      ],
+      [
+        "Sybil 官方定价页（Ten Door 兑换与免费结束口径）",
+        "https://sybil.com/pricing"
+      ],
+      [
+        "OpenKodo 官方公开接口（圣诞 promo 字段已 null）",
+        "https://api.openkodo.ai/api/public/plans"
+      ],
+      [
+        "腾讯云开发小程序成长计划官方文档（三期）",
+        "https://docs.cloudbase.net/ai/ai-inspire-plan"
+      ],
+      [
+        "Command Code 官方 Pricing & Limits（Flint / Beam / Crux）",
+        "https://commandcode.ai/docs/resources/pricing-limits"
+      ],
+      [
+        "TRAE 大学生专属福利官方页",
+        "https://www.trae.cn/events/student-verification"
+      ],
+      [
+        "Google One 学生优惠原条款",
+        "https://one.google.com/offer/studentoffer8?g1_landing_page=0"
+      ],
+      [
+        "OpenDesign Go 官方活动与价格页",
+        "https://go.open-design.ai/"
+      ],
+      [
+        "OpenAI Skydive 官方促销帮助页",
+        "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-31",
     "area": "年末最后一日到期活动复核、Sybil Ten Door 与 Google Vids 口径更正、2 项官方新免费额度",
     "summary": "① 经官方页/官方公开接口/官方 X oEmbed 实读（均 HTTP 200）刷新 checked 至 2026-12-31 的既有条目共 33 条（29 条 14 天内到期批次＋4 条补充复核的非临期进行中活动）。今日（lastDay 2026-12-31）到期且官方原文未见延期的保留原 lastDay 由前端到期自动归历史：Gemini 3.6/3.8 Flash Standard 阶段价（$0.75/$3.75 等至 12-31，2027-01-01 起 $1.50/$7.50）、ChatGPT Business Fast 标准费率、Google 美国学生 12 个月 AI Pro（非美 Plus 三处官方口径仍冲突，保留来源冲突/有效性待确认与排除加拿大）、腾讯云 TokenHub 新人包（最近更新仍为 12-24 21:08，写截至 12-31、后续以运营/公告为准）、WorkBuddy DeepSeek V4.1 Flash（X 官方 oEmbed 复核 12-14 原帖 FREE through the end of December）、Vercel AI Gateway Fish Audio 两模型、Lovable 移动 App 首提示词（上限 20 credits）、LangSmith raven-1 与 Plus 新订阅者、Asari 项目赠额（官网仍仅通用 free credits 入口，无 $20/12-31 文案，保留有效性待确认与原 lastDay）、OpenKodo 圣诞年付/钱包充赠/Team 阶梯三项（官方接口 ends_at 2026-12-31T23:59:59Z 与 enabled 未变，新前端包 ChristmasPage-3a5wBk6s.js 规则亦核对一致）、微信云开发二期（二期模型与额度未变，14 亿视频 Token 与 deepseek-v4.1-flash-1214 属三期列）、SCNet 新人 1 亿 Tokens（北京时间至 12-31 23:59，约 22:35 北京时间复核页面结束弹窗未触发）。精确时刻到期项：Slapjam Nimble Fox 09:30 EST 领码页仍在架，交件截止保持 15:00 UTC（美东 10:00）；Copilot Adaptive 30% off（至 12-31 23:59:59 PT）；Kiro 10,000 积分（至 12-31 23:59:59 UTC）。2027-01 上旬批次核对未变：Sybil 全开放模型免费（至 2027-01-01 09:00 PT）、Vercel $10 Pro+Token Pass（补明官方列首年 1 个合资格域名免费，至 1-03 23:59 PST）、Skydive（至 1-02 10:00 PT）、Claude 2x 用量与贴纸（至 1-03）、Slapjam FinalForge（兑换至 1-08 00:00 UTC）、Command Code crux-alpha:free（至 1-05 00:00 UTC，补明官方卡片每日 1,000 次、账户须 $1 额度与不支持 CMD_ZDR=1）、Upstage Solar Mini 4.5 Hermes 免费与 API 减 70%（至 1-06 UTC）。② 口径更正与补充复核：Sybil Ten Door 今日 12-31 门 Open now、12-22–30 全 Closed，昨日「开 12-30+12-31 累计最多 5%」不再适用，更正为今日起只能开 12-31 一扇 +2.5%（25% 上限仅限 12-22 起每天开齐者）；Google Vids（id 不变）官方博文写 Through January 31, 2027 免费生成最多 25 段 AI 视频并对比「Up from four video generations per month」，但未对 25 单独写 per month（限额帮助页常规个人号另列 60 秒/月），已将标题与说明改为不绝对断言「每月 25」并补官方限额链接；Slapjam 渠道 Meshy 70%/60% 码（SLAPJAM70 / SLAPJAM60 至 2027-01-31）与 Quadcode Discord #quadcode-ai 发码规则在 Slapjam 官网与 itch.io 今日复核未变；Fish Audio 原厂 s3-pro-free 官方文档仍列 $0 且无截止日（同日退役的是旧 s1 而非 s3-pro-free）。③ 新增 2 条官方已核验公开免费活动：a) 七牛云 Conatus（qiniu/conatus-free）：详情页正文、起止模块与 FAQ 均写至 2027-01-31 23:59（北京时间），但 AI 首页卡片仍标 10.24–12.31，已在 dateText/note 如实注明页面口径差异；实名用户每日 1 亿 Token 免费（含缓存输入计量），可选单笔 >100 元充值提至 10 亿/日（非免费领取前提），用尽拒用不扣余额、不自动转付费；b) Command Code glyph-cluster:free stealth 预览免费（$0/百万 token，每日 1,000 次，账户须 $1 额度，不支持 CMD_ZDR=1，官方写 while the stealth preview lasts 未给固定截止日）。④ 未核成保留原 checked（今日对 curl 均 403 Cloudflare，未改 checked）：Perplexity Education Pro（p-edu 保留 2026-11-26）、OpenDesign billing（od-starter-credit 保留 2026-11-26）、Meshy Z-Axis（m-meshy-zaxis-26 保留 2026-11-27）、Meshy 年付八折 promo-code 页（meshy-annual-20-dec2026 保留 2026-12-14，其 lastDay 12-31 到期由前端自动归历史）。模真真汇总页另列的华为云码道 50 积分签到（公开落地页未展示该规则）与移动云 MoMA/MobileClaw（公开页为 JS 空壳未直读规则）未予新增；未写入任何私人或凭据信息。",
